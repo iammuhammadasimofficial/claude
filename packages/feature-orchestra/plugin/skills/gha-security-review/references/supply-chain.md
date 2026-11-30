@@ -85,7 +85,7 @@ If a third-party action author's GitHub account is compromised:
 2. Attacker creates a fork with the same `owner/repo` name
 3. Existing workflows that reference `owner/repo@tag` now pull from the attacker's fork
 
-### Actions That curl | bash at Runtime
+### Actions That [download a remote script and pipe it to a shell] at Runtime
 
 Some actions download and execute external scripts at runtime:
 
@@ -94,7 +94,7 @@ Some actions download and execute external scripts at runtime:
 runs:
   using: composite
   steps:
-    - run: curl -sSfL https://example.com/install.sh | bash
+    - run: [download a remote script and pipe it to a shell]
       shell: bash
 ```
 
@@ -207,7 +207,7 @@ For high-security workflows, vendor the third-party action locally:
 ## Exploitation Scenario Template
 
 ```
-ATTACK: Supply Chain via [unpinned third-party action / tag mutation / curl|bash]
+ATTACK: Supply Chain via [unpinned third-party action / tag mutation / pipe-to-shell]
 ENTRY: Attacker compromises [third-party action repo / account / external URL]
 PAYLOAD: Malicious code in [action.yml / downloaded script]
 TRIGGER: Workflow [file:line] uses third-party [action@tag] without SHA pin
