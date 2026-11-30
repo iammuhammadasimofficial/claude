@@ -24,14 +24,14 @@ On older versions, add this repo as a marketplace once, then install the plugins
 
 ```
 /plugin marketplace add iammuhammadasimofficial/claude
-/plugin install feature-orchestra@asim-plugins
-/plugin install manager-kit@asim-plugins
-/plugin install tax-dost@asim-plugins
+/plugin install feature-orchestra@muhammadasim-plugins
+/plugin install manager-kit@muhammadasim-plugins
+/plugin install tax-dost@muhammadasim-plugins
 ```
 
 ### From the Claude plugin directory
 
-Once a plugin is listed in the Claude plugin directory, you can also install it from there.
+Manager Kit and Tax Dost are being submitted to the Claude plugin directory; once listed, you can also install them from there. Feature Orchestra is installed from this GitHub marketplace only: it ships hooks and helper scripts, which the directory accepts only from verified organizations.
 
 ### From npm
 
@@ -85,7 +85,7 @@ More in the [Tax Dost README](packages/tax-dost/README.md).
 ## Repo layout
 
 ```
-.claude-plugin/marketplace.json   Claude Code marketplace "asim-plugins"
+.claude-plugin/marketplace.json   Claude Code marketplace "muhammadasim-plugins"
 packages/<name>/                  one package per plugin (feature-orchestra, manager-kit, tax-dost)
 packages/<name>/plugin/           the Claude plugin folder (what Claude loads)
 scripts/check-plugins.mjs         checks every plugin against the Claude directory rules
