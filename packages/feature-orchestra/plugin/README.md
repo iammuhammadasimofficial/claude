@@ -89,6 +89,10 @@ With no tracker connected, tickets are kept as local markdown files in the proje
 
 ---
 
+## Privacy
+
+The publisher collects no data. Read the full [privacy policy](https://github.com/iammuhammadasimofficial/claude/blob/main/packages/feature-orchestra/plugin/PRIVACY.md).
+
 ## Moving from claude-code-teams
 
 The plugin used to be called `claude-code-teams` and lived in its own repository. Names starting with `claude-` are reserved for Anthropic, so it was renamed to fit the Claude plugin directory. To switch:
@@ -277,3 +281,11 @@ These are separate projects you can install next to this plugin. They are linked
 - [google-chat-mcp-local](https://www.npmjs.com/package/google-chat-mcp-local): a local Google Chat MCP server by the same author.
 
 Run `claude plugin validate` on any plugin you edit, and `claude plugin eval` to test skills.
+
+## About the author
+
+I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
+
+- Website: [muhammadasim.com](https://muhammadasim.com)
+- GitHub: [iammuhammadasimofficial](https://github.com/iammuhammadasimofficial)
+- LinkedIn: [iammuhammadasim](https://www.linkedin.com/in/iammuhammadasim/)

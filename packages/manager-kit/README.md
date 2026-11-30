@@ -262,3 +262,11 @@ npm run check   # node --check on every file
 ## License
 
 MIT
+
+## About the author
+
+I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
+
+- Website: [muhammadasim.com](https://muhammadasim.com)
+- GitHub: [iammuhammadasimofficial](https://github.com/iammuhammadasimofficial)
+- LinkedIn: [iammuhammadasim](https://www.linkedin.com/in/iammuhammadasim/)

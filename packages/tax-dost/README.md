@@ -88,6 +88,10 @@ Browser help in `/tax-dost:file-iris` happens only if you say yes in the convers
 
 Tax Dost refuses to help hide or misclassify income, create or backdate documents, or avoid registering or filing.
 
+## Privacy
+
+The publisher collects no data. Read the full [privacy policy](https://github.com/iammuhammadasimofficial/claude/blob/main/packages/tax-dost/plugin/PRIVACY.md).
+
 ## Not professional advice
 
 Tax Dost gives guidance only. It is not a substitute for a licensed tax practitioner, and you are responsible for what you file.
@@ -101,3 +105,11 @@ Muhammad Asim, https://muhammadasim.com
 ## License
 
 MIT
+
+## About the author
+
+I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
+
+- Website: [muhammadasim.com](https://muhammadasim.com)
+- GitHub: [iammuhammadasimofficial](https://github.com/iammuhammadasimofficial)
+- LinkedIn: [iammuhammadasim](https://www.linkedin.com/in/iammuhammadasim/)

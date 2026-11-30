@@ -17,3 +17,11 @@ _These are illustrations of the plugin in the Claude desktop app's Code tab, not
 This folder is not published to npm. Claude Code installs the plugin with the `/plugin install` command above, straight from this repository.
 
 MIT licensed. Vendored skills keep their own licenses; see the plugin README.
+
+## About the author
+
+I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
+
+- Website: [muhammadasim.com](https://muhammadasim.com)
+- GitHub: [iammuhammadasimofficial](https://github.com/iammuhammadasimofficial)
+- LinkedIn: [iammuhammadasim](https://www.linkedin.com/in/iammuhammadasim/)
