@@ -6,7 +6,7 @@ argument-hint: "[--json]"
 Run this command and summarise it as a short table (account, where it runs, window, percent used, when it resets):
 
 ```
-npx claude-manager-kit@1.1.0 usage $ARGUMENTS
+npx claude-manager-kit@1.1.1 usage $ARGUMENTS
 ```
 
 The command also writes `board/limits.json` in the assistant home.

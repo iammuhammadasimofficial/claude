@@ -34,7 +34,7 @@ The `manager-kit` skill loads when you work in an assistant home or ask about yo
 
 ## What this plugin runs, reads and sends
 
-- **Runs:** only `npx claude-manager-kit@1.1.0` with the subcommands above. The version is pinned. Claude asks for your permission before each command, as usual.
+- **Runs:** only `npx claude-manager-kit@1.1.1` with the subcommands above. The version is pinned. Claude asks for your permission before each command, as usual.
 - **Downloads:** the claude-manager-kit package from the public npm registry, the first time `npx` needs it.
 - **Reads and writes:** files in your assistant home (the folder with `manager-kit.json`) and in `~/.claude-manager-kit/` (account settings and job files).
 - **Sends:** nothing itself. claude-manager-kit makes no network calls of its own. Lead jobs run `claude` on your other accounts, or on your other machines over SSH with your own keys, so your Claude conversations go to Anthropic as they always do.

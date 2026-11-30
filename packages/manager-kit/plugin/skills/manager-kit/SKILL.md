@@ -10,7 +10,7 @@ claude-manager-kit turns the user's own Claude plan into a personal manager. A m
 All commands run through the published npm package, pinned to an exact version:
 
 ```
-npx claude-manager-kit@1.1.0 <command>
+npx claude-manager-kit@1.1.1 <command>
 ```
 
 ## Recognise an assistant home

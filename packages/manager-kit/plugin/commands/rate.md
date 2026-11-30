@@ -10,7 +10,7 @@ Log a rating for the manager. The user's input: $ARGUMENTS
 3. Run the command, quoting each value:
 
    ```
-   npx claude-manager-kit@1.1.0 rate <good|bad> "<what>" "<why>" --rule "<rule>"
+   npx claude-manager-kit@1.1.1 rate <good|bad> "<what>" "<why>" --rule "<rule>"
    ```
 
    Leave out `--rule` for a good rating unless the user gave one.
