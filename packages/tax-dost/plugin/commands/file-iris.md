@@ -3,7 +3,9 @@ description: Walk through filing your return on FBR's IRIS portal, field by fiel
 argument-hint: "[guide | browser]"
 ---
 
-Help the user fill in their return on IRIS, FBR's online filing portal, using the figures prepared with the tax-dost skill. Mode requested: $ARGUMENTS
+First load the `tax-dost:tax-dost` skill with the Skill tool and follow it. It holds the rules, the tax year check and the reference files.
+
+Help the user fill in their return on IRIS, FBR's online filing portal, using the figures prepared. Mode requested: $ARGUMENTS
 
 Follow these rules exactly:
 

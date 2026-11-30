@@ -3,7 +3,9 @@ description: Check which legal tax reliefs, credits and lower rates you can clai
 argument-hint: "[your situation]"
 ---
 
-Go through every legal relief in the tax-dost skill that could apply to this user. Context from the user: $ARGUMENTS
+First load the `tax-dost:tax-dost` skill with the Skill tool and follow it. It holds the rules, the tax year check and the reference files.
+
+Go through every legal relief in the skill that could apply to this user. Context from the user: $ARGUMENTS
 
 For each relief that may apply, give:
 

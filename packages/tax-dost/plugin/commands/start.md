@@ -3,7 +3,9 @@ description: Start a Tax Dost session. Find out what kind of taxpayer you are an
 argument-hint: "[anything about your situation]"
 ---
 
-Start a Tax Dost session using the tax-dost skill. What the user said so far: $ARGUMENTS
+First load the `tax-dost:tax-dost` skill with the Skill tool and follow it. It holds the rules, the tax year check and the reference files.
+
+Start a Tax Dost session. What the user said so far: $ARGUMENTS
 
 1. Greet the user in one line and say that Tax Dost is an unofficial community tool, not affiliated with FBR or the Government of Pakistan.
 2. Check the tax year, as the skill describes, before quoting any number.

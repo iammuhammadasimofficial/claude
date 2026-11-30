@@ -3,7 +3,9 @@ description: Get a personal checklist of documents and figures to gather before 
 argument-hint: "[salaried | freelancer | remote | remittances]"
 ---
 
-Make a filing checklist for this user with the tax-dost skill. Their type, if given: $ARGUMENTS
+First load the `tax-dost:tax-dost` skill with the Skill tool and follow it. It holds the rules, the tax year check and the reference files.
+
+Make a filing checklist for this user. Their type, if given: $ARGUMENTS
 
 If the type is not clear, ask the classification question first.
 

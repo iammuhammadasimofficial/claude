@@ -3,7 +3,9 @@ description: Prepare or check your wealth statement so it reconciles with last y
 argument-hint: "[last year's closing figures or this year's changes]"
 ---
 
-Help the user prepare or check their wealth statement, following section 5 of the tax-dost skill. Input from the user: $ARGUMENTS
+First load the `tax-dost:tax-dost` skill with the Skill tool and follow it. It holds the rules, the tax year check and the reference files.
+
+Help the user prepare or check their wealth statement, following section 5 of the skill. Input from the user: $ARGUMENTS
 
 1. Ask for last year's closing figures first. This year's opening must equal them exactly.
 2. Collect changes during the year: assets bought or sold, loans taken or repaid, gifts and remittances received, and personal expenses.

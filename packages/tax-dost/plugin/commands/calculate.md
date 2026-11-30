@@ -3,7 +3,9 @@ description: Estimate your Pakistan income tax for the year, step by step, from 
 argument-hint: "[your income figures]"
 ---
 
-Estimate the user's income tax using the tax-dost skill. Figures from the user: $ARGUMENTS
+First load the `tax-dost:tax-dost` skill with the Skill tool and follow it. It holds the rules, the tax year check and the reference files.
+
+Estimate the user's income tax. Figures from the user: $ARGUMENTS
 
 1. If you do not yet know the user's type and tax year, ask first, as in `/tax-dost:start`.
 2. Confirm for every amount whether it is gross or net of tax already withheld.
