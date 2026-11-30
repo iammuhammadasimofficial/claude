@@ -1,0 +1,22 @@
+{
+  "name": "manager-kit",
+  "displayName": "Manager Kit",
+  "version": "1.1.0",
+  "description": "Run your claude-manager-kit assistant from inside Claude Code: set it up, check its health and plan limits, log ratings it learns from, and drive lead jobs on extra accounts and machines.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Muhammad Asim",
+    "url": "https://muhammad-asim.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/iammuhammadasimofficial/claude/tree/main/packages/claude-manager-kit",
+  "repository": "https://github.com/iammuhammadasimofficial/claude",
+  "keywords": [
+    "manager",
+    "triage",
+    "parallel",
+    "leads",
+    "ratings",
+    "productivity"
+  ]
+}

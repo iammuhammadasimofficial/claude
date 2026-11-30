@@ -42,11 +42,12 @@
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/iammuhammadasimofficial/claude-manager-kit.git"
+    "url": "git+https://github.com/iammuhammadasimofficial/claude.git",
+    "directory": "packages/claude-manager-kit"
   },
   "license": "MIT",
-  "homepage": "https://github.com/iammuhammadasimofficial/claude-manager-kit#readme",
+  "homepage": "https://github.com/iammuhammadasimofficial/claude/tree/main/packages/claude-manager-kit#readme",
   "bugs": {
-    "url": "https://github.com/iammuhammadasimofficial/claude-manager-kit/issues"
+    "url": "https://github.com/iammuhammadasimofficial/claude/issues"
   }
 }

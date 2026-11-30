@@ -5,5 +5,12 @@
     "name": "Muhammad Asim",
     "url": "https://muhammad-asim.com"
   },
-  "plugins": []
+  "plugins": [
+    {
+      "name": "manager-kit",
+      "source": "./packages/claude-manager-kit/plugin",
+      "description": "Run your claude-manager-kit assistant from Claude Code: setup, health checks, plan limits, ratings and lead jobs.",
+      "category": "productivity"
+    }
+  ]
 }
