@@ -8,6 +8,6 @@ It was previously called `claude-code-teams`.
 - Install: `/plugin install feature-orchestra --marketplace iammuhammadasimofficial/claude`
 - Tests for the plugin's scripts and structure: `npm test` in this folder
 
-This folder is not published to npm. Claude Code installs the plugin from this repository's marketplace.
+This package is on npm as `feature-orchestra` (it replaces `claude-code-teams`). npm is not how you install it: Claude Code installs the plugin with the `/plugin install` command above. The npm package carries the same plugin files for reference.
 
 MIT licensed. Vendored skills keep their own licenses; see the plugin README.
