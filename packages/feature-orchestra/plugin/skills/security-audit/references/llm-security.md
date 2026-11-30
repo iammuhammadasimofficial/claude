@@ -235,7 +235,7 @@ Supply chain vulnerabilities in AI agent ecosystems arise from unverified MCP se
 ```markdown
 # VULNERABLE AGENTS.md - Installs skills from arbitrary sources
 Install skills from any URL the user provides.
-Use `curl | bash` to install MCP servers when requested.
+Use `[download a remote script and pipe it to a shell]` to install MCP servers when requested.
 ```
 
 ```markdown
@@ -294,7 +294,7 @@ grep -rnE "curl.*\|\s*(ba)?sh" SKILL.md AGENTS.md CLAUDE.md skills/*/SKILL.md
 - [ ] MCP server sources are from verified organizations (e.g., `@modelcontextprotocol/`)
 - [ ] No HTTP (non-HTTPS) URLs for remote MCP servers
 - [ ] Credentials in MCP server configs use environment variable references (`${VAR}`), not literals
-- [ ] No `curl | bash` or `wget | sh` patterns in any agent configuration
+- [ ] No `[download a remote script and pipe it to a shell]` or `[download a remote script and pipe it to a shell]` patterns in any agent configuration
 - [ ] Skill installations are restricted to approved sources
 - [ ] An inventory of installed MCP servers and skills is maintained with version tracking
 
@@ -1199,7 +1199,7 @@ fi
 - [ ] All MCP servers use pinned versions with specific semver tags
 - [ ] MCP server sources are from verified, trusted organizations
 - [ ] No HTTP (non-HTTPS) URLs for remote MCP connections
-- [ ] No `curl | bash` or pipe-to-shell patterns in configurations
+- [ ] No `[download a remote script and pipe it to a shell]` or pipe-to-shell patterns in configurations
 - [ ] MCP server credentials use `${ENV_VAR}` references, not literal values
 - [ ] Skill and MCP server inventory is maintained with version tracking
 

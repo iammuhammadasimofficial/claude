@@ -53,6 +53,16 @@ const SECRET_PATTERNS = [
   ["email with a literal password", /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}[^\n]{0,80}?pass(?:word)?\W{1,8}['"][^<'"\s]{6,}['"]/i],
 ];
 
+// Strings that registry malware scanners treat as live attacks, even inside docs.
+// npm suspended the publishing account over these once; they must never ship.
+const PAYLOAD_PATTERNS = [
+  ["reverse shell over /dev/tcp", /\/dev\/tcp\/[^\s"'\]]+/],
+  ["netcat reverse shell", /\b(?:nc|ncat|netcat)\s+-e\s+\S+/],
+  ["download piped to a shell", /\b(?:curl|wget)\s+[^\n|]*https?:\/\/[^\n|]*\|\s*(?:sudo\s+)?(?:ba|z)?sh\b/],
+  ["base64 decoded into a shell", /base64\s+(?:-d|--decode)[^\n|]*\|\s*(?:ba)?sh\b/],
+  ["PowerShell download and run", /\b(?:IEX|Invoke-Expression)\s*\(.*DownloadString/i],
+  ["crypto miner", /\b(?:xmrig|stratum\+tcp:\/\/)/i],
+];
 const LAUNCHER = /(?:^|[\s"'`])(npx|bunx|uvx|pnpm\s+dlx|yarn\s+dlx|pipx\s+run|uv\s+run)\s+([^\s"'`]+)/g;
 
 // ---------------------------------------------------------------- helpers
@@ -289,6 +299,9 @@ function checkPlugin(pluginDir) {
     const text = buf.toString("utf8");
     if (text.startsWith("version https://git-lfs.github.com/spec/v1")) flag("no Git LFS pointers", r);
 
+    for (const [label, re] of PAYLOAD_PATTERNS) {
+      if (re.test(text)) flag("no live attack payloads", `${r}: ${label}`);
+    }
     for (const [label, re] of SECRET_PATTERNS) {
       if (re.test(text)) flag("no secrets", `${r}: looks like a ${label}`);
     }

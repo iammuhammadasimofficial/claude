@@ -5,7 +5,7 @@
 > in the **azd-deployment** plugin skill if installed.
 
 ## Install
-curl -fsSL https://aka.ms/install-azd.sh | bash
+Install the Azure Developer CLI from https://aka.ms/azd-install (winget, Homebrew, or the official install script).
 
 ## Quick Start
 ```bash

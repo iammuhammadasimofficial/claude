@@ -4,7 +4,7 @@ Free, open source plugins for Claude. Each plugin lives in its own folder under 
 
 | Plugin | Claude plugin name | npm | What it does |
 |---|---|---|---|
-| [Feature Orchestra](packages/feature-orchestra) | `feature-orchestra` | [`feature-orchestra`](https://www.npmjs.com/package/feature-orchestra) | Multi-agent feature-delivery pipeline: 60 specialist agents take a feature from requirements to an open pull request, using your own tracker, hosting and observability tools. Formerly `claude-code-teams`. |
+| [Feature Orchestra](packages/feature-orchestra) | `feature-orchestra` | not on npm | Multi-agent feature-delivery pipeline: 60 specialist agents take a feature from requirements to an open pull request, using your own tracker, hosting and observability tools. Formerly `claude-code-teams`. |
 | [Manager Kit](packages/manager-kit) | `manager-kit` | [`claude-manager-kit`](https://www.npmjs.com/package/claude-manager-kit) | Turns your Claude Code subscription into a manager that triages and routes work across accounts and machines. |
 | [Tax Dost](packages/tax-dost) | `tax-dost` | [`tax-dost`](https://www.npmjs.com/package/tax-dost) | Helps people in Pakistan understand, prepare and file their income tax return. Unofficial, not affiliated with FBR. |
 
