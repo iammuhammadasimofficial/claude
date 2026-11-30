@@ -1,0 +1,27 @@
+{
+  "name": "asim-claude-plugins",
+  "private": true,
+  "description": "Monorepo for Muhammad Asim's Claude plugins and their npm packages.",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "check": "node scripts/check-plugins.mjs",
+    "validate": "node scripts/validate-plugins.mjs",
+    "test": "npm test --workspaces --if-present",
+    "changeset": "changeset",
+    "version-packages": "changeset version && node scripts/sync-plugin-versions.mjs",
+    "release": "changeset publish"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iammuhammadasimofficial/claude.git"
+  },
+  "devDependencies": {
+    "@changesets/cli": "^3.1.0"
+  }
+}
