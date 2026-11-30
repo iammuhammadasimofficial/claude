@@ -1,0 +1,50 @@
+{
+  "name": "tax-dost",
+  "version": "0.0.1",
+  "description": "Tax Dost: unofficial Claude plugin to help people in Pakistan prepare and file their income tax return. Not affiliated with FBR.",
+  "type": "module",
+  "bin": {
+    "tax-dost": "bin/cli.js"
+  },
+  "files": [
+    "plugin",
+    "bin",
+    "scripts",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "zip": "node scripts/build-skill-zip.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "pakistan",
+    "income-tax",
+    "tax-return",
+    "fbr",
+    "iris",
+    "salaried",
+    "freelancer",
+    "remittances",
+    "claude-plugin",
+    "claude-skill"
+  ],
+  "author": {
+    "name": "Muhammad Asim",
+    "url": "https://muhammad-asim.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/iammuhammadasimofficial/claude/tree/main/packages/tax-dost#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iammuhammadasimofficial/claude.git",
+    "directory": "packages/tax-dost"
+  },
+  "bugs": {
+    "url": "https://github.com/iammuhammadasimofficial/claude/issues"
+  }
+}

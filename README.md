@@ -39,6 +39,21 @@ npm install -g claude-manager-kit
 npx tax-dost help
 ```
 
+## Tax Dost
+
+Tax Dost is a free Claude plugin that helps people in Pakistan understand and prepare their income tax return with the Federal Board of Revenue (FBR), and walk through filing on IRIS. It is for salaried people, freelancers and IT exporters, and remote workers or people receiving money from abroad.
+
+- **Not official.** Tax Dost is an independent community project. It is not a government project and is not affiliated with, endorsed by, or an official product of FBR or the Government of Pakistan.
+- **Built on public sources.** Its knowledge comes from official documents that FBR publishes publicly on fbr.gov.pk, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. Links to every source are included, and copies of the official PDFs are in [`packages/tax-dost/official-docs/`](packages/tax-dost/official-docs).
+- **Tax year covered.** The bundled references cover tax year 2026 (income from 1 July 2025 to 30 June 2026, Finance Act 2025). Rules change every year, so for any other year Tax Dost checks fbr.gov.pk first.
+- **Privacy.** The plugin stores nothing and sends nothing anywhere. Claude may search fbr.gov.pk to check current-year rules. Tax details you share stay in your own Claude conversation.
+- **Browser use.** Only with your permission. You log in yourself. Claude never types passwords and never submits the return.
+- **Not professional advice.** Guidance only, not a substitute for a licensed tax practitioner. You are responsible for what you file.
+
+**Why it exists.** I built Tax Dost to help people. I used it myself to prepare and file my own return, and I am sharing it so others can file correctly and on time and claim every legal relief they are entitled to. [Muhammad Asim](https://muhammad-asim.com)
+
+More in the [Tax Dost README](packages/tax-dost/README.md).
+
 ## Repo layout
 
 ```

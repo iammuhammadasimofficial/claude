@@ -1,0 +1,15 @@
+{
+  "name": "tax-dost",
+  "displayName": "Tax Dost",
+  "version": "0.0.1",
+  "description": "Unofficial helper for people in Pakistan to understand, prepare and file their income tax return on IRIS. Built on public FBR documents. Not affiliated with FBR. Guidance only, not professional tax advice.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Muhammad Asim",
+    "url": "https://muhammad-asim.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/iammuhammadasimofficial/claude/tree/main/packages/tax-dost",
+  "repository": "https://github.com/iammuhammadasimofficial/claude",
+  "keywords": ["pakistan", "income-tax", "tax-return", "iris", "salaried", "freelancer", "remittances"]
+}
