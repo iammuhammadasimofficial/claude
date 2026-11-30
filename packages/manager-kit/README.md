@@ -19,6 +19,12 @@ npx claude-manager-kit
 
 Answer a few plain questions (about 5 minutes), then open the generated folder in Claude Desktop and paste one prompt. Requires Node 18+ and Claude Code. Works on Windows, macOS and Linux.
 
+## In use
+
+<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/manager-kit/docs/illustrations/usage-and-leads.png" alt="Illustration: /manager-kit:usage and /manager-kit:lead status showing plan limits and lead jobs in the Claude desktop app" width="100%">
+
+_These are illustrations of the plugin in the Claude desktop app's Code tab, not screenshots. Real output varies._
+
 ## Best with Claude Code Desktop
 
 Built for and works best in the **Code tab of the Claude desktop app** (Claude Code Desktop). There the manager runs as one long-lived session, can start and message your other sessions, create scheduled tasks (digests, board refresh, daily learning) and use your connectors.

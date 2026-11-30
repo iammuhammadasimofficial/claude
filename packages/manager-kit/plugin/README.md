@@ -4,6 +4,12 @@ Manager Kit is the Claude Code plugin for [claude-manager-kit](https://www.npmjs
 
 This plugin lets you run that manager from inside Claude Code with slash commands, and teaches Claude how an assistant home works.
 
+## In use
+
+<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/manager-kit/docs/illustrations/usage-and-leads.png" alt="Illustration: /manager-kit:usage and /manager-kit:lead status showing plan limits and lead jobs in the Claude desktop app" width="100%">
+
+_These are illustrations of the plugin in the Claude desktop app's Code tab, not screenshots. Real output varies._
+
 ## Install
 
 ```

@@ -8,6 +8,12 @@ Feature Orchestra was previously called **claude-code-teams**. See [Moving from 
 
 ---
 
+## In use
+
+<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/feature-orchestra/docs/illustrations/orchestrate-feature.png" alt="Illustration: /feature-orchestra:orchestrate-feature running a team through requirements, plan, build and review in the Claude desktop app" width="100%">
+
+_These are illustrations of the plugin in the Claude desktop app's Code tab, not screenshots. Real output varies._
+
 ## Requirements
 
 - **Claude Code**, recent enough for Agent Teams and `/plugin install ... --marketplace`.
