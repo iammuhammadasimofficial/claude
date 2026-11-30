@@ -41,6 +41,10 @@ The `manager-kit` skill loads when you work in an assistant home or ask about yo
 - **Never:** asks for, stores or prints passwords, tokens or API keys. It never runs the interactive setup or login for you.
 - **No hooks, no MCP servers, no browser use.**
 
+## Privacy
+
+The publisher collects no data. Read the full [privacy policy](https://github.com/iammuhammadasimofficial/claude/blob/main/packages/manager-kit/plugin/PRIVACY.md).
+
 ## More
 
 Full documentation, the setup wizard, safety model and platform notes are in the [claude-manager-kit README](https://github.com/iammuhammadasimofficial/claude/tree/main/packages/manager-kit#readme).
@@ -48,3 +52,11 @@ Full documentation, the setup wizard, safety model and platform notes are in the
 ## License
 
 MIT. Built by [Muhammad Asim](https://muhammadasim.com).
+
+## About the author
+
+I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
+
+- Website: [muhammadasim.com](https://muhammadasim.com)
+- GitHub: [iammuhammadasimofficial](https://github.com/iammuhammadasimofficial)
+- LinkedIn: [iammuhammadasim](https://www.linkedin.com/in/iammuhammadasim/)
