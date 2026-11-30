@@ -35,12 +35,35 @@ Once a plugin is listed in the Claude plugin directory, you can also install it 
 
 ### From npm
 
-Each package also ships on npm. See the package README for what its command line tool does.
+Each package also ships on npm. npm is not how you install the Claude plugins; it carries each plugin's files and, for Manager Kit and Tax Dost, a small command line helper.
 
 ```
-npm install -g claude-manager-kit
-npx tax-dost help
+npx claude-manager-kit        # Manager Kit setup wizard
+npx tax-dost help             # Tax Dost helper: install the skill or zip it for claude.ai
 ```
+
+## Feature Orchestra
+
+Feature Orchestra is a multi-agent feature-delivery pipeline for Claude Code, built on Agent Teams. A lead agent conducts 60 specialist agents: one prompt goes through requirements and legacy analysis, a plan, a parallel frontend and backend build, parallel QA, security and performance reviews, and ends with an open pull request. It pauses only for real business decisions and the final merge, which always stays with you.
+
+- **Works with your tools.** Tickets come from whatever tracker you use (Jira, ClickUp, Linear, Asana, Trello, Notion, GitHub Issues, Azure DevOps, or local markdown files). Hosting, observability, payments, marketing automation and supplier APIs are handled generically, with popular tools as examples.
+- **Broad stack coverage.** 247 skills for Next.js and React, Angular, Vue and Nuxt, Svelte, Astro, React Native and Expo, Flutter, PostgreSQL, MySQL, MariaDB, MongoDB and Redis, AWS, Azure and Google Cloud, Terraform and Kubernetes, SEO and more. Most are vendored from official upstream sources with their licenses kept.
+- **Quality gates.** Coverage gates, Playwright end-to-end tests, and QA, security and performance reviews loop until they pass, instead of asking you.
+- **What it runs.** Three local hooks: a guard that blocks code edits on main in your primary checkout, a lint and type check before a task completes, and a knowledge base index refresh. No bundled MCP servers, no telemetry, no AI attribution in commits or pull requests.
+- **Needs** Claude Code with Agent Teams enabled. Install with `/plugin install feature-orchestra --marketplace iammuhammadasimofficial/claude`, then run `/feature-orchestra:help`.
+
+Formerly `claude-code-teams`. More in the [Feature Orchestra README](packages/feature-orchestra/plugin/README.md).
+
+## Manager Kit
+
+Manager Kit turns the Claude plan you already pay for into a personal manager. It triages your chat, mail and tickets, replies in your tone, sends hands-on work to parallel Claude accounts and machines, watches your plan limits, and learns from your good and bad ratings. It needs no API keys and makes no network calls of its own.
+
+- **Two parts.** The npm package `claude-manager-kit` sets up the manager's home folder with a short wizard (`npx claude-manager-kit`). The Claude plugin `manager-kit` lets you drive it from Claude Code.
+- **Commands.** `/manager-kit:setup`, `/manager-kit:doctor` (health check), `/manager-kit:usage` (plan limits for every account and machine), `/manager-kit:rate` (log a good or bad rating it learns from) and `/manager-kit:lead` (start, check or stop work on another account or machine).
+- **Safe by default.** It starts in propose-only mode, keeps an always-ask list (production, money, access, deleting data), never asks for passwords or tokens, and puts no AI attribution in commits.
+- **Works on** Windows, macOS and Linux, best in the Claude desktop app's Code tab.
+
+More in the [Manager Kit plugin README](packages/manager-kit/plugin/README.md) and the [claude-manager-kit README](packages/manager-kit/README.md).
 
 ## Tax Dost
 
@@ -55,13 +78,15 @@ Tax Dost is a free Claude plugin that helps people in Pakistan understand and pr
 
 **Why it exists.** I built Tax Dost to help people. I used it myself to prepare and file my own return, and I am sharing it so others can file correctly and on time and claim every legal relief they are entitled to. [Muhammad Asim](https://muhammadasim.com)
 
+To file with browser help, run `/tax-dost:file-iris browser` once your figures are ready (`/tax-dost:start`, then `/tax-dost:calculate`). Claude fills IRIS screen by screen after you confirm each one; you log in and you submit. Without a connected browser it falls back to guide mode.
+
 More in the [Tax Dost README](packages/tax-dost/README.md).
 
 ## Repo layout
 
 ```
 .claude-plugin/marketplace.json   Claude Code marketplace "asim-plugins"
-packages/<name>/                  one npm package per plugin
+packages/<name>/                  one package per plugin (feature-orchestra, manager-kit, tax-dost)
 packages/<name>/plugin/           the Claude plugin folder (what Claude loads)
 scripts/check-plugins.mjs         checks every plugin against the Claude directory rules
 scripts/validate-plugins.mjs      runs `claude plugin validate` on every plugin
