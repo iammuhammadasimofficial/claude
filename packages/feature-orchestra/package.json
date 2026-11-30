@@ -1,6 +1,6 @@
 {
   "name": "feature-orchestra",
-  "version": "0.22.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Feature Orchestra: multi-agent feature-delivery pipeline plugin for Claude Code (formerly claude-code-teams). Installs with /plugin, not from npm.",
   "keywords": [

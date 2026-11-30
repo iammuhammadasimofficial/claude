@@ -6,7 +6,7 @@ argument-hint: "[--home <path>]"
 Run this command and summarise the result for the user:
 
 ```
-npx claude-manager-kit@1.1.0 doctor $ARGUMENTS
+npx claude-manager-kit@1.1.1 doctor $ARGUMENTS
 ```
 
 - List anything marked as failing first, with the fix hint the tool printed.
