@@ -3,7 +3,6 @@
   "displayName": "Tax Dost",
   "version": "0.1.0",
   "description": "Unofficial helper for people in Pakistan to understand, prepare and file their income tax return on IRIS. Built on public FBR documents. Not affiliated with FBR. Guidance only, not professional tax advice.",
-  "icon": "./.claude-plugin/icon.png",
   "author": {
     "name": "Muhammad Asim",
     "url": "https://muhammadasim.com"
