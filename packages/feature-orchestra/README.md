@@ -4,6 +4,12 @@ Feature Orchestra is a multi-agent feature-delivery pipeline for Claude Code. A 
 
 It was previously called `claude-code-teams`.
 
+## In use
+
+<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/feature-orchestra/docs/illustrations/orchestrate-feature.png" alt="Illustration: /feature-orchestra:orchestrate-feature running a team through requirements, plan, build and review in the Claude desktop app" width="100%">
+
+_These are illustrations of the plugin in the Claude desktop app's Code tab, not screenshots. Real output varies._
+
 - The plugin itself, with install steps and full documentation: [plugin/README.md](plugin/README.md)
 - Install: `/plugin install feature-orchestra --marketplace iammuhammadasimofficial/claude`
 - Tests for the plugin's scripts and structure: `npm test` in this folder

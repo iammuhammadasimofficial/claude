@@ -2,6 +2,16 @@
 
 **Tax Dost** ("tax friend") is a free Claude plugin that helps people in Pakistan understand and prepare their income tax return with the Federal Board of Revenue (FBR), and walk through filing on IRIS.
 
+## In use
+
+<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/tax-dost/docs/illustrations/calculate-desktop.png" alt="Illustration: /tax-dost:calculate working out tax on a Rs. 3,000,000 salary in the Claude desktop app" width="100%">
+
+<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/tax-dost/docs/illustrations/file-iris-desktop.png" alt="Illustration: /tax-dost:file-iris in browser mode listing the IRIS fields it will fill and waiting for confirmation" width="100%">
+
+<p align="center"><img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/tax-dost/docs/illustrations/freelancer-mobile.png" alt="Illustration: Tax Dost answering a freelancer in Roman Urdu on a phone" width="320"></p>
+
+_These are illustrations of the plugin in the Claude desktop app's Code tab, not screenshots. Real output varies._ On a phone, use the Tax Dost skill in the Claude app: run `npx tax-dost zip` on a computer and upload the zip where your claude.ai settings list skills. The slash commands need Claude Code; the skill alone gives the same answers in chat.
+
 ## Who it is for
 
 - Salaried people
