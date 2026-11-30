@@ -49,7 +49,7 @@ const hex = (h) => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), pa
 
 const ICONS = {
   // Manager Kit: one manager node handing work to three lead nodes.
-  "claude-manager-kit": {
+  "manager-kit": {
     background: hex("#23264F"),
     layers: [
       { color: hex("#8A90D9"), shape: capsule(512, 380, 262, 690, 22) },

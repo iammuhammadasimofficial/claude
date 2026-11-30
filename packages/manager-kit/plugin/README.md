@@ -37,7 +37,7 @@ The `manager-kit` skill loads when you work in an assistant home or ask about yo
 
 ## More
 
-Full documentation, the setup wizard, safety model and platform notes are in the [claude-manager-kit README](https://github.com/iammuhammadasimofficial/claude/tree/main/packages/claude-manager-kit#readme).
+Full documentation, the setup wizard, safety model and platform notes are in the [claude-manager-kit README](https://github.com/iammuhammadasimofficial/claude/tree/main/packages/manager-kit#readme).
 
 ## License
 
