@@ -51,11 +51,13 @@ On older Claude Code versions, add the marketplace first, then install:
 
 ```
 /plugin marketplace add iammuhammadasimofficial/claude
-/plugin install feature-orchestra@asim-plugins
+/plugin install feature-orchestra@muhammadasim-plugins
 /reload-plugins
 ```
 
 Check it loaded with `/feature-orchestra:help`.
+
+Feature Orchestra is installed from this GitHub marketplace, not from the Claude plugin directory. It ships hooks and helper scripts, which the directory accepts only from verified organizations.
 
 ### 3. Connect your own tools (optional)
 
@@ -102,7 +104,7 @@ Commands change from `/claude-code-teams:<command>` to `/feature-orchestra:<comm
 ## Updating
 
 ```
-/plugin marketplace update asim-plugins
+/plugin marketplace update muhammadasim-plugins
 /reload-plugins
 ```
 

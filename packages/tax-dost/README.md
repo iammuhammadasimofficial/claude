@@ -38,7 +38,7 @@ The bundled references cover **tax year 2026**: income from 1 July 2025 to 30 Ju
 /plugin install tax-dost --marketplace iammuhammadasimofficial/claude
 ```
 
-On Claude Code older than 2.1.275, run `/plugin marketplace add iammuhammadasimofficial/claude` first, then `/plugin install tax-dost@asim-plugins`.
+On Claude Code older than 2.1.275, run `/plugin marketplace add iammuhammadasimofficial/claude` first, then `/plugin install tax-dost@muhammadasim-plugins`.
 
 ### With this npm package
 

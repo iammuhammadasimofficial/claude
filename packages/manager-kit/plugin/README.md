@@ -16,7 +16,7 @@ _These are illustrations of the plugin in the Claude desktop app's Code tab, not
 /plugin install manager-kit --marketplace iammuhammadasimofficial/claude
 ```
 
-On Claude Code older than 2.1.275, run `/plugin marketplace add iammuhammadasimofficial/claude` first, then `/plugin install manager-kit@asim-plugins`.
+On Claude Code older than 2.1.275, run `/plugin marketplace add iammuhammadasimofficial/claude` first, then `/plugin install manager-kit@muhammadasim-plugins`.
 
 You need Node 18 or later. The first time a command runs, `npx` downloads the claude-manager-kit package from the npm registry.
 
