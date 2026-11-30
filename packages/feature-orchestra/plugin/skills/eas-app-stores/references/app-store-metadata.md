@@ -97,7 +97,7 @@ Create `store.config.json` at your project root:
       "lastName": "Doe",
       "email": "review@example.com",
       "phone": "+1 555-123-4567",
-      "notes": "Demo account: test@example.com / password123"
+      "notes": "Demo account: <demo-account-email> / <demo-account-password>"
     }
   }
 }

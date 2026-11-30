@@ -1133,7 +1133,7 @@ public function debugInfo(): Response
 #[Route('/api/test/login')]
 public function testLogin(): JsonResponse
 {
-    $token = $this->auth->login('admin@example.com', 'test123');
+    $token = $this->auth->login('admin@example.com', '<test-password>');
 
     return new JsonResponse(['token' => $token]);
 }
@@ -1386,9 +1386,9 @@ in a single request that bypasses per-request rate limiting.
 ```json
 // VULNERABLE: Batch of login attempts in a single request
 [
-  { "query": "mutation { login(email: \"admin@example.com\", password: \"password1\") { token } }" },
-  { "query": "mutation { login(email: \"admin@example.com\", password: \"password2\") { token } }" },
-  { "query": "mutation { login(email: \"admin@example.com\", password: \"password3\") { token } }" }
+  { "query": "mutation { login(email: \"admin@example.com\", password: \"<test-password>\") { token } }" },
+  { "query": "mutation { login(email: \"admin@example.com\", password: \"<test-password>\") { token } }" },
+  { "query": "mutation { login(email: \"admin@example.com\", password: \"<test-password>\") { token } }" }
 ]
 ```
 

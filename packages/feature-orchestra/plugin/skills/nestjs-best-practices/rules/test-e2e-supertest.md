@@ -121,7 +121,7 @@ describe('Protected Routes (e2e)', () => {
     // Get auth token
     const loginResponse = await request(app.getHttpServer())
       .post('/auth/login')
-      .send({ email: 'test@test.com', password: 'password' });
+      .send({ email: 'test@test.com', password: '<test-password>' });
 
     authToken = loginResponse.body.accessToken;
   });

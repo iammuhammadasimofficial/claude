@@ -439,7 +439,7 @@ describe('Login', () => {
   it('should be valid with correct data', () => {
     component.model.set({
       email: 'test@example.com',
-      password: 'password123',
+      password: '<test-password>',
     });
     
     expect(component.loginForm().valid()).toBeTrue();
@@ -643,7 +643,7 @@ test.describe('Login', () => {
     await page.goto('/login');
     
     await page.fill('input[name="email"]', 'test@example.com');
-    await page.fill('input[name="password"]', 'password123');
+    await page.fill('input[name="password"]', '<test-password>');
     await page.click('button[type="submit"]');
     
     await expect(page).toHaveURL('/dashboard');
@@ -654,7 +654,7 @@ test.describe('Login', () => {
     await page.goto('/login');
     
     await page.fill('input[name="email"]', 'wrong@example.com');
-    await page.fill('input[name="password"]', 'wrongpassword');
+    await page.fill('input[name="password"]', '<wrong-password>');
     await page.click('button[type="submit"]');
     
     await expect(page.locator('.error')).toBeVisible();

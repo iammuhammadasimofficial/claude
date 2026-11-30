@@ -49,6 +49,8 @@ const SECRET_PATTERNS = [
   ["npm token", /\bnpm_[A-Za-z0-9]{36}\b/],
   ["Slack token", /\bxox[abprs]-[A-Za-z0-9-]{10,}/],
   ["Private key", /-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----/],
+  ["JSON Web Token", /\beyJ[A-Za-z0-9_-]{8,}\.eyJ[A-Za-z0-9_-]{8,}\.[A-Za-z0-9_-]{8,}/],
+  ["email with a literal password", /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[a-z]{2,}[^\n]{0,80}?pass(?:word)?\W{1,8}['"][^<'"\s]{6,}['"]/i],
 ];
 
 const LAUNCHER = /(?:^|[\s"'`])(npx|bunx|uvx|pnpm\s+dlx|yarn\s+dlx|pipx\s+run|uv\s+run)\s+([^\s"'`]+)/g;

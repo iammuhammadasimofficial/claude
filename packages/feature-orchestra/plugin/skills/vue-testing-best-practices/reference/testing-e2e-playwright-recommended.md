@@ -194,7 +194,7 @@ import { LoginPage } from './pages/LoginPage'
 test('successful login', async ({ page }) => {
   const loginPage = new LoginPage(page)
   await loginPage.goto()
-  await loginPage.login('user@example.com', 'password123')
+  await loginPage.login('user@example.com', '<test-password>')
 
   await expect(page).toHaveURL('/dashboard')
 })
