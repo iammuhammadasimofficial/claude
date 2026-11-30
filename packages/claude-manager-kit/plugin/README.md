@@ -41,4 +41,4 @@ Full documentation, the setup wizard, safety model and platform notes are in the
 
 ## License
 
-MIT. Built by [Muhammad Asim](https://muhammad-asim.com).
+MIT. Built by [Muhammad Asim](https://muhammadasim.com).

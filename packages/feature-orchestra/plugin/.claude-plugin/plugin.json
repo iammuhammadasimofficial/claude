@@ -1,0 +1,15 @@
+{
+  "name": "feature-orchestra",
+  "displayName": "Feature Orchestra",
+  "version": "0.21.0",
+  "description": "Multi-agent feature-delivery pipeline on Claude Code Agent Teams: a lead agent conducts 60 specialists through requirements and legacy analysis, planning, parallel frontend and backend builds, QA, security and performance reviews, and an open pull request. Works with your own tracker, hosting and observability tools.",
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Muhammad Asim",
+    "url": "https://muhammadasim.com"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/iammuhammadasimofficial/claude/tree/main/packages/feature-orchestra/plugin",
+  "repository": "https://github.com/iammuhammadasimofficial/claude",
+  "keywords": ["agent-teams", "orchestration", "multi-agent", "feature-delivery", "code-review", "planning", "nextjs", "angular", "vue", "react-native", "flutter", "cloud", "observability"]
+}

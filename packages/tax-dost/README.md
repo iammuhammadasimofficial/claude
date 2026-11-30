@@ -86,7 +86,7 @@ Tax Dost gives guidance only. It is not a substitute for a licensed tax practiti
 
 I built Tax Dost to help people. I used it myself to prepare and file my own return, and I am sharing it so others can file correctly and on time and claim every legal relief they are entitled to.
 
-Muhammad Asim, https://muhammad-asim.com
+Muhammad Asim, https://muhammadasim.com
 
 ## License
 

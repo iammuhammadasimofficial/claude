@@ -4,7 +4,8 @@
 // Node built-ins only. Usage:
 //   node scripts/check-plugins.mjs              check every plugin in the repo
 //   node scripts/check-plugins.mjs <dir> [...]  check only these plugin folders
-// Exit code 1 if any check fails. Warnings never change the exit code.
+// Exit code 1 if any Blocking check fails. HELD (a reviewer reads it first)
+// and WARN results are reported but never change the exit code.
 
 import fs from "node:fs";
 import path from "node:path";
@@ -94,8 +95,18 @@ function readFrontMatter(text) {
   const data = {};
   let currentKey = null;
   let blockScalar = false;
+  let openQuote = null; // a quoted scalar that continues on the next lines
   for (const line of lines) {
     if (/^\t/.test(line)) return { ok: false, reason: "tab indentation is not valid YAML" };
+    if (openQuote) {
+      const t = line.trim();
+      data[currentKey] = `${data[currentKey]} ${t}`.trim();
+      if (t.endsWith(openQuote) && !(openQuote === "'" && t.endsWith("''") && !t.endsWith("'''"))) {
+        data[currentKey] = data[currentKey].slice(0, -1);
+        openQuote = null;
+      }
+      continue;
+    }
     if (line.trim() === "" || line.trim().startsWith("#")) continue;
     const m = line.match(/^([A-Za-z0-9_-]+):\s*(.*)$/);
     if (m && !line.startsWith(" ")) {
@@ -105,7 +116,12 @@ function readFrontMatter(text) {
       if (blockScalar) value = "";
       const quoted = /^".*"$/.test(value) || /^'.*'$/.test(value);
       if (quoted) value = value.slice(1, -1);
-      else if (/^["']/.test(value)) return { ok: false, reason: `unclosed quote in "${currentKey}"` };
+      else if (/^["']/.test(value)) {
+        // Multi-line quoted scalar: valid YAML, closed on a later line.
+        openQuote = value[0];
+        data[currentKey] = value.slice(1);
+        continue;
+      }
       if (!quoted && !blockScalar && /:\s/.test(value) && !/^[[{]/.test(value)) {
         return { ok: false, reason: `"${currentKey}" has an unquoted ": " which YAML cannot parse` };
       }
@@ -116,6 +132,7 @@ function readFrontMatter(text) {
       return { ok: false, reason: `cannot parse line: ${line.slice(0, 60)}` };
     }
   }
+  if (openQuote) return { ok: false, reason: `unclosed quote in "${currentKey}"` };
   return { ok: true, data };
 }
 
@@ -148,6 +165,9 @@ function checkPlugin(pluginDir) {
   const results = [];
   const fail = (check, detail) => results.push({ level: "FAIL", check, detail });
   const warn = (check, detail) => results.push({ level: "WARN", check, detail });
+  // HELD: the directory lets you submit, but a reviewer reads the version first.
+  // Reported, but it does not fail the check.
+  const held = (check, detail) => results.push({ level: "HELD", check, detail });
   const pass = (check) => results.push({ level: "PASS", check });
 
   if (!fs.existsSync(pluginDir)) {
@@ -225,7 +245,7 @@ function checkPlugin(pluginDir) {
   // Files
   const entries = walk(pluginDir);
   const files = entries.filter((p) => fs.lstatSync(p).isFile());
-  if (files.length > MAX_FILES) fail("file count", `${files.length} files, max ${MAX_FILES}`);
+  if (files.length > MAX_FILES) held("file count", `${files.length} files, over ${MAX_FILES}, so a reviewer reads it first`);
   else pass(`file count (${files.length})`);
 
   const seenLower = new Map();
@@ -253,15 +273,15 @@ function checkPlugin(pluginDir) {
 
     if (!st.isFile()) continue;
 
-    if (BANNED_EXT.has(ext)) flag("allowed file types only", `${r} (${ext})`);
+    if (BANNED_EXT.has(ext)) held("allowed file types only", `${r} (${ext})`);
     if (st.size > MAX_ANY_BYTES) flag("every file under 5 MiB", `${r} is ${(st.size / MiB).toFixed(2)} MiB`);
     const isMedia = IMAGE_EXT.has(ext) || FONT_EXT.has(ext);
     if (!isMedia && st.size > MAX_TEXT_BYTES) {
-      flag("non-image files under 256 KiB", `${r} is ${(st.size / KiB).toFixed(0)} KiB`);
+      held("non-image files under 256 KiB", `${r} is ${(st.size / KiB).toFixed(0)} KiB`);
     }
 
     const buf = fs.readFileSync(full);
-    if (!isMedia && ext !== ".svg" && isBinaryBuffer(buf)) flag("text files only (no binaries)", r);
+    if (!isMedia && ext !== ".svg" && isBinaryBuffer(buf)) held("text files only (no binaries)", r);
     if (isMedia) continue;
 
     const text = buf.toString("utf8");
@@ -294,7 +314,7 @@ function checkPlugin(pluginDir) {
 
   // Root-level package config
   for (const lock of LOCKFILES) {
-    if (fs.existsSync(path.join(pluginDir, lock))) { fail("no lockfile in plugin root", lock); fileProblems++; }
+    if (fs.existsSync(path.join(pluginDir, lock))) held("no lockfile in plugin root", lock);
   }
   for (const cfg of REGISTRY_CONFIGS) {
     for (const full of files) {

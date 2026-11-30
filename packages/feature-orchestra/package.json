@@ -1,0 +1,27 @@
+{
+  "name": "feature-orchestra",
+  "version": "0.21.0",
+  "private": true,
+  "description": "Feature Orchestra: multi-agent feature-delivery pipeline plugin for Claude Code. Installs with /plugin, not from npm.",
+  "license": "MIT",
+  "author": {
+    "name": "Muhammad Asim",
+    "url": "https://muhammadasim.com"
+  },
+  "homepage": "https://github.com/iammuhammadasimofficial/claude/tree/main/packages/feature-orchestra#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iammuhammadasimofficial/claude.git",
+    "directory": "packages/feature-orchestra"
+  },
+  "bugs": {
+    "url": "https://github.com/iammuhammadasimofficial/claude/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/scripts.spec.mjs tests/static.spec.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

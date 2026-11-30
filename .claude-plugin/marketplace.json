@@ -3,7 +3,7 @@
   "description": "Free Claude plugins by Muhammad Asim.",
   "owner": {
     "name": "Muhammad Asim",
-    "url": "https://muhammad-asim.com"
+    "url": "https://muhammadasim.com"
   },
   "plugins": [
     {
@@ -17,6 +17,12 @@
       "source": "./packages/tax-dost/plugin",
       "description": "Unofficial helper for Pakistan income tax returns on IRIS: calculation, reliefs, wealth statement and filing walkthrough. Not affiliated with FBR.",
       "category": "productivity"
+    },
+    {
+      "name": "feature-orchestra",
+      "source": "./packages/feature-orchestra/plugin",
+      "description": "Multi-agent feature-delivery pipeline on Agent Teams: 60 specialist agents from requirements to an open pull request, with your own tracker, hosting and observability tools.",
+      "category": "development"
     }
   ]
 }

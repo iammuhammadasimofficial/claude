@@ -62,6 +62,20 @@ const ICONS = {
       { color: hex("#FFFFFF"), shape: circle(762, 712, 88) },
     ],
   },
+  // Feature Orchestra: a lead point conducting five rising stage bars.
+  "feature-orchestra": {
+    background: hex("#1B1F3B"),
+    layers: [
+      { color: hex("#3D4480"), shape: capsule(232, 330, 512, 250, 14) },
+      { color: hex("#3D4480"), shape: capsule(792, 330, 512, 250, 14) },
+      { color: hex("#FF8A5B"), shape: circle(512, 250, 64) },
+      { color: hex("#5EC8F2"), shape: capsule(232, 760, 232, 600, 46) },
+      { color: hex("#7BE0B5"), shape: capsule(372, 760, 372, 520, 46) },
+      { color: hex("#FFD166"), shape: capsule(512, 760, 512, 440, 46) },
+      { color: hex("#7BE0B5"), shape: capsule(652, 760, 652, 520, 46) },
+      { color: hex("#5EC8F2"), shape: capsule(792, 760, 792, 600, 46) },
+    ],
+  },
   // Tax Dost: a return form with a tick, on a teal ground.
   "tax-dost": {
     background: hex("#0E5C55"),
