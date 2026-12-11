@@ -1,6 +1,6 @@
 {
   "name": "claude-manager-kit",
-  "version": "1.1.0",
+  "version": "1.1.2",
   "description": "Turn your existing Claude Code subscription into a manager that triages, routes work to parallel accounts and machines, replies in your tone and learns from your ratings. No API keys, no API costs.",
   "type": "module",
   "bin": {
