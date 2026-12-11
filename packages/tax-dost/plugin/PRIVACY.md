@@ -6,11 +6,11 @@ Tax Dost is a free, independent community plugin for Claude. It is not affiliate
 
 ## What the publisher collects
 
-Nothing. The publisher, Muhammad Asim, runs no server for Tax Dost, has no accounts, and receives no data from you. The plugin has no analytics, no cookies and no tracking.
+Nothing. The publisher, Muhammad Asim, runs nothing for Tax Dost, has no accounts, and receives no data from you. The plugin has no analytics, no cookies and no tracking.
 
 ## What the plugin is
 
-Tax Dost is made of text files only: instructions for Claude and summaries of public FBR documents. It has no scripts, no servers and nothing that runs on its own. It stores nothing on your computer.
+Tax Dost is made of text files only: instructions for Claude and summaries of public FBR documents. It stores nothing on your computer.
 
 ## What happens to the details you share
 
@@ -20,7 +20,7 @@ Tax Dost asks you not to paste CNIC numbers, passwords, PINs, one-time codes or 
 
 ## Other services
 
-- **Search:** Claude may search for FBR's latest documents to check the rules for the current tax year.
+- **Look-ups:** Claude may look up FBR's latest documents to check the rules for the current tax year.
 - **Browser help:** only if you say yes in the conversation and Claude has a browser available. You log in to IRIS yourself. Claude lists every field and value and waits for your confirmation before filling a screen, and it never presses Submit. Data you confirm is entered in FBR's IRIS system, which is governed by FBR.
 
 ## Children

@@ -1,6 +1,6 @@
 # Official sources
 
-Every reference in Tax Dost comes from documents that FBR publishes. The publisher keeps copies of the smaller PDFs, with where each original came from, alongside the Tax Dost source.
+Every reference in Tax Dost comes from documents that FBR publishes. The publisher keeps copies of the smaller documents alongside the Tax Dost source.
 
 ## Documents
 

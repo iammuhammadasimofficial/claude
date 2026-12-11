@@ -19,4 +19,4 @@ Notes:
 - If the Rate Card and a Circular differ by a rounding amount (for example the fixed amounts in salary slabs 5 and 6), use the Rate Card.
 - Section 154A rates in the Rate Card apply to tax years 2024 to 2026. For later years, check FBR's newest Rate Card.
 - Section 63A (tax credit for profit on a low-cost housing loan) was added by the Finance Act 2025.
-- The First Schedule rate tables did not survive text extraction from the Ordinance PDF. Use the Rate Card and Circular 01 for rates.
+- The First Schedule rate tables did not survive text extraction from the Ordinance. Use the Rate Card and Circular 01 for rates.

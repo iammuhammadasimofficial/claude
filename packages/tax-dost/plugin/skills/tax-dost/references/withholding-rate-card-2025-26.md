@@ -1,7 +1,7 @@
 # FBR Withholding Income Tax Rate Card
 **Updated up to June 30, 2025, as per Finance Act, 2025**
 
-Source: FBR Withholding Tax Rate Card, updated to 30 June 2025, published by FBR as a PDF.
+Source: FBR Withholding Tax Rate Card, updated to 30 June 2025, published by FBR.
 
 > Disclaimer (FBR's own): This Withholding Tax Rates Card is an effort to facilitate
 > taxpayers, withholding agents and other stakeholders. The original statute (Income Tax
@@ -155,7 +155,7 @@ Non-ATL only: **0.80%** of cash withdrawn in a day (aggregate exceeding Rs. 50,0
 | Above 3000cc | 12.00% | 36.00% |
 
 *(Fixed-rupee schedules for annual token/transfer tax and lump-sum lifetime tax by
-engine capacity are also in the official card: see source PDF for full detail.)*
+engine capacity are also in the official card: see the official card for full detail.)*
 
 ## Section 231C: Advance Tax on Foreign Domestic Workers
 ATL: Rs. 200,000 | Non-ATL: Rs. 400,000
@@ -168,7 +168,7 @@ ATL: Rs. 200,000 | Non-ATL: Rs. 400,000
 | Others | 12.00% | 24.00% |
 
 ## Section 234: Tax on Motor Vehicles (annual/token)
-Varies by vehicle type, seating, and engine capacity: see source PDF for the full
+Varies by vehicle type, seating, and engine capacity: see the official card for the full
 fixed-rupee table (goods transport, passenger transport per seat, and private motor
 vehicles by cc, both annual and lump-sum collection modes).
 
@@ -240,4 +240,4 @@ This is the withholding on payments abroad by card, such as foreign subscription
 2. For Section 231B(2): where engine capacity doesn't apply and value >= Rs. 5 million,
    rate is Rs. 20,000, reduced by 10% each year from first registration date.
 3. For Section 234: transitional provision regarding the 2022 Ordinance period: see
-   original PDF for exact wording if relevant to a historical calculation.
+   original card for exact wording if relevant to a historical calculation.

@@ -4,7 +4,7 @@
 
 ## On a phone
 
-The slash commands need Claude Code. On a phone, the Tax Dost skill gives the same answers in chat in the Claude app.
+The slash commands work on a computer. On a phone, the Tax Dost skill gives the same answers in chat.
 
 ## Who it is for
 
@@ -39,9 +39,9 @@ The `tax-dost` skill also loads by itself when you ask Claude about Pakistani in
 
 ## What it does with your data
 
-- **Stores nothing and sends nothing anywhere.** The plugin is only text: instructions and reference summaries. It has no scripts, no servers and nothing that runs on its own.
+- **Stores nothing and sends nothing anywhere.** The plugin is only text: instructions and reference summaries.
 - Tax details you share stay in your own Claude conversation.
-- Claude may search for FBR's latest documents to check the current year's rules.
+- Claude may look up FBR's latest documents to check the current year's rules.
 - Tax Dost asks you not to paste CNIC numbers, passwords or full bank account numbers into the chat.
 
 ## Browser use
@@ -78,4 +78,4 @@ MIT
 
 ## About the author
 
-I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
+I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude. I share these plugins for free so others can use them too.
