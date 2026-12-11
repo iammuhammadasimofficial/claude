@@ -110,6 +110,17 @@ cmk doctor
 
 No Node yet? See the platform steps below.
 
+### The Claude Code plugin
+
+The Manager Kit plugin adds `/manager-kit:setup`, `doctor`, `usage`, `rate` and `lead` to Claude Code. From plugin version 1.1.1 it runs the `claude-manager-kit` command you installed, so install the tool globally first:
+
+```
+npm install -g claude-manager-kit
+/plugin install manager-kit --marketplace iammuhammadasimofficial/claude
+```
+
+The first line runs in your terminal, the second inside Claude Code. On Claude Code older than 2.1.275, run `/plugin marketplace add iammuhammadasimofficial/claude` first, then `/plugin install manager-kit@muhammadasim-plugins`.
+
 ## Windows, macOS and Linux
 
 Verified on Windows 11 (PowerShell, cmd and Git Bash, paths with spaces and non-ASCII characters). The macOS and Linux steps below are written from the platform documentation and are **not yet tested by the author**; CI runs the unit tests on all three. Please open an issue if a step is wrong.

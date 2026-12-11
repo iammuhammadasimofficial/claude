@@ -5,13 +5,15 @@ description: Use when the user works with a claude-manager-kit assistant home (a
 
 # Working with a claude-manager-kit assistant
 
-claude-manager-kit turns the user's own Claude plan into a personal manager. A manager session triages chat, mail and tickets, and hands hands-on work to "leads": background Claude jobs on extra accounts or other machines. It learns from the user's good and bad ratings. It uses no API keys. Everything lives in plain files.
+claude-manager-kit turns the user's own Claude plan into a personal manager. A manager session triages chat, mail and tickets, and hands hands-on work to "leads": background Claude jobs on extra accounts or other machines. It learns from the user's good and bad ratings. It works with the user's existing Claude plan. Everything lives in plain files.
 
-All commands run through the published npm package, pinned to an exact version:
+All commands run through the claude-manager-kit command line tool, which the user sets up themselves:
 
 ```
-npx claude-manager-kit@1.1.0 <command>
+claude-manager-kit <command>
 ```
+
+If the `claude-manager-kit` command is not found, tell the user to set up the tool first, as the claude-manager-kit README in the publisher's GitHub repository explains. Do not set it up for them. This plugin is written for claude-manager-kit 1.1. If `claude-manager-kit --version` reports an older version, say that some commands may be missing.
 
 ## Recognise an assistant home
 
@@ -25,7 +27,7 @@ An assistant home is a folder that contains `manager-kit.json`. Key files:
 - `leads/LEAD-RULES.md` and `leads/<name>/`: rules for every lead, plus a brief and a task list per lead.
 - `tone/`: the user's tone model and examples.
 
-Account logins and job files live outside the home, in `~/.claude-manager-kit/`.
+The tool keeps lead job files outside the home. Read them through `lead status` and `lead result`.
 
 ## Commands
 
@@ -51,6 +53,6 @@ Pass `--home <path>` when the current folder is not inside the assistant home an
 
 ## Never
 
-- Ask for, read, store or print a password, token or API key. Accounts sign in with Claude's own login, and SSH uses the user's own keys.
+- Ask the user for sign-in details of any kind. Accounts sign in through Claude's own login, and other machines are reached with the access the user already has.
 - Add AI attribution lines to commits or pull requests.
 - Run the interactive `setup` or `join` wizard through a tool call. Give the user the command to run in their own terminal instead.

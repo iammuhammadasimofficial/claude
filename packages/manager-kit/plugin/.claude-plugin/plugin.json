@@ -1,7 +1,7 @@
 {
   "name": "manager-kit",
   "displayName": "Manager Kit",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Run your claude-manager-kit assistant from inside Claude Code: set it up, check its health and plan limits, log ratings it learns from, and drive lead jobs on extra accounts and machines.",
   "author": {
     "name": "Muhammad Asim",

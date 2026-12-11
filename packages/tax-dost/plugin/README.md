@@ -2,15 +2,9 @@
 
 **Tax Dost** ("tax friend") is a free Claude plugin that helps people in Pakistan understand and prepare their income tax return with the Federal Board of Revenue (FBR), and walk through filing on IRIS.
 
-## In use
+## On a phone
 
-<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/tax-dost/docs/illustrations/calculate-desktop.png" alt="Illustration: /tax-dost:calculate working out tax on a Rs. 3,000,000 salary in the Claude desktop app" width="100%">
-
-<img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/tax-dost/docs/illustrations/file-iris-desktop.png" alt="Illustration: /tax-dost:file-iris in browser mode listing the IRIS fields it will fill and waiting for confirmation" width="100%">
-
-<p align="center"><img src="https://raw.githubusercontent.com/iammuhammadasimofficial/claude/main/packages/tax-dost/docs/illustrations/freelancer-mobile.png" alt="Illustration: Tax Dost answering a freelancer in Roman Urdu on a phone" width="320"></p>
-
-_These are illustrations of the plugin in the Claude desktop app's Code tab, not screenshots. Real output varies._ On a phone, use the Tax Dost skill in the Claude app: run `npx tax-dost zip` on a computer and upload the zip where your claude.ai settings list skills. The slash commands need Claude Code; the skill alone gives the same answers in chat.
+The slash commands need Claude Code. On a phone, use the Tax Dost skill in the Claude app instead: it gives the same answers in chat. The Tax Dost page in the publisher's GitHub repository explains how to add the skill.
 
 ## Who it is for
 
@@ -24,19 +18,11 @@ Tax Dost is an independent community project. It is not a government project and
 
 ## Built on public sources
 
-Its knowledge comes from official documents that FBR publishes publicly on fbr.gov.pk, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. Links to every source are included in `skills/tax-dost/references/official-sources.md`.
+Its knowledge comes from official documents that FBR publishes publicly on the FBR website, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. The full title of every source is listed in `skills/tax-dost/references/official-sources.md`.
 
 ## Tax year covered
 
-The bundled references cover **tax year 2026**: income from 1 July 2025 to 30 June 2026, under the Finance Act 2025. Tax rules change every year. For any other year, Tax Dost tells you the bundled rules may be out of date and checks fbr.gov.pk before quoting a rate.
-
-## Install
-
-```
-/plugin install tax-dost --marketplace iammuhammadasimofficial/claude
-```
-
-On Claude Code older than 2.1.275, run `/plugin marketplace add iammuhammadasimofficial/claude` first, then `/plugin install tax-dost@muhammadasim-plugins`.
+The bundled references cover **tax year 2026**: income from 1 July 2025 to 30 June 2026, under the Finance Act 2025. Tax rules change every year. For any other year, Tax Dost tells you the bundled rules may be out of date and checks the FBR website before quoting a rate.
 
 ## Commands
 
@@ -53,9 +39,9 @@ The `tax-dost` skill also loads by itself when you ask Claude about Pakistani in
 
 ## What it does with your data
 
-- **Stores nothing and sends nothing anywhere.** The plugin is only text: instructions and reference summaries. It has no scripts, hooks or servers.
+- **Stores nothing and sends nothing anywhere.** The plugin is only text: instructions and reference summaries. It has no scripts, no servers and nothing that runs on its own.
 - Tax details you share stay in your own Claude conversation.
-- Claude may search the web, mainly fbr.gov.pk, to check the current year's rules.
+- Claude may search the web, mainly the FBR website, to check the current year's rules.
 - Tax Dost asks you not to paste CNIC numbers, passwords or full bank account numbers into the chat.
 
 ## Browser use
@@ -74,7 +60,7 @@ Tax Dost refuses to help hide or misclassify income, create or backdate document
 
 ## Privacy
 
-The publisher collects no data. Read the full [privacy policy](https://github.com/iammuhammadasimofficial/claude/blob/main/packages/tax-dost/plugin/PRIVACY.md).
+The publisher collects no data. The full privacy policy is in `PRIVACY.md` in this plugin.
 
 ## Not professional advice
 
@@ -84,7 +70,7 @@ Tax Dost gives guidance only. It is not a substitute for a licensed tax practiti
 
 I built Tax Dost to help people. I used it myself to prepare and file my own return, and I am sharing it so others can file correctly and on time and claim every legal relief they are entitled to.
 
-Muhammad Asim, https://muhammadasim.com
+Muhammad Asim
 
 ## License
 
@@ -93,7 +79,3 @@ MIT
 ## About the author
 
 I am Muhammad Asim, a software architect who works AI-native. I have been building software since 2012, and today I build with Claude Code, the Claude Agent SDK, MCP servers, plugins, skills and multi-agent teams. I share these plugins for free so others can use them too.
-
-- Website: [muhammadasim.com](https://muhammadasim.com)
-- GitHub: [iammuhammadasimofficial](https://github.com/iammuhammadasimofficial)
-- LinkedIn: [iammuhammadasim](https://www.linkedin.com/in/iammuhammadasim/)

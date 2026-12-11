@@ -1,6 +1,6 @@
 # Income Tax Ordinance, 2001: table of contents
 
-From FBR's consolidated "Income Tax Ordinance, 2001, Amended upto 31st July, 2025". Use it to find the right section number. Page numbers refer to the official PDF: https://download1.fbr.gov.pk/Docs/2025881983148210Income-Tax-Ordinance,-2001-Amended-upto-31.07.2025.pdf
+From FBR's consolidated "Income Tax Ordinance, 2001, Amended upto 31st July, 2025". Use it to find the right section number. Page numbers refer to FBR's official consolidated PDF of the Ordinance.
 
 st JULY, 2025
 

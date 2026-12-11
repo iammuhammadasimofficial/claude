@@ -13,6 +13,18 @@ PDFs larger than 5 MiB are not stored here. Use the link instead.
 | `FBR-Circular-02-2025-26-Sales-Tax-Federal-Excise.pdf` | Circular No. 02 of 2025-26, Sales Tax and Federal Excise | https://download1.fbr.gov.pk/Docs/202584118361586CircularNO02of2025-26SalesTax&FederalExcise.pdf | 2026-11-30 | 2026 | 4.5 MiB |
 | `FBR-Budget-2025-26-Salient-Features.pdf` | Budget 2025-26 Salient Features | https://fbr.gov.pk/Budget2025-26/SalientFeatures/Salient-Feature.pdf | 2026-11-30 | 2026 | 0.2 MiB |
 
+## FBR pages
+
+These addresses used to live in the plugin's `official-sources.md`. The plugin now names each document and FBR section in words, and the addresses are kept here.
+
+- Federal Budget 2025-26: https://fbr.gov.pk/Budget2025-26/default.html
+- Finance Act 2025 and its circulars: https://fbr.gov.pk/Budget2025-26/FinanceAct.html
+- FBR home page: https://www.fbr.gov.pk/
+- Acts, ordinances and rules: https://www.fbr.gov.pk/act-rules-ordinances/131226
+- Withholding tax rate cards: https://fbr.gov.pk/withholding-taxes-rate-card/174298/174301
+- IRIS filing portal: https://iris.fbr.gov.pk
+- IRIS payment (PSID): https://iris.fbr.gov.pk/payment
+
 ## Not stored here (over 5 MiB)
 
 | Title | Source URL | Tax year | Size |

@@ -1,6 +1,6 @@
 # Income Tax Ordinance, 2001: key sections
 
-Verbatim text of the sections Tax Dost uses most, from FBR's consolidated "Income Tax Ordinance, 2001, Amended upto 31st July, 2025". The text was extracted from the official PDF, so tables and some formatting are lost. Numbers in square brackets, such as `1[`, are FBR's amendment footnote markers. When exact wording matters, read the official PDF (link in `official-sources.md`).
+Verbatim text of the sections Tax Dost uses most, from FBR's consolidated "Income Tax Ordinance, 2001, Amended upto 31st July, 2025". The text was extracted from the official PDF, so tables and some formatting are lost. Numbers in square brackets, such as `1[`, are FBR's amendment footnote markers. When exact wording matters, read FBR's official consolidated Ordinance (full title in `official-sources.md`).
 
 Rate tables (the First Schedule) did not survive extraction. Use `withholding-rate-card-2025-26.md` and `circular-01-2025-26.md` for slabs and rates.
 

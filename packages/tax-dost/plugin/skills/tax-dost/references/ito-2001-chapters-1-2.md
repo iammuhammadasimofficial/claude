@@ -1,6 +1,6 @@
 # Income Tax Ordinance, 2001: Chapters I and II (sections 1 to 8)
 
-Verbatim text from FBR's consolidated "Income Tax Ordinance, 2001, Amended upto 31st July, 2025": Chapter I (Preliminary, including every definition in section 2) and Chapter II (Charge of Tax). The text was extracted from the official PDF, so tables and some formatting are lost. Numbers in square brackets, such as `1[`, are FBR's amendment footnote markers. For exact wording, read the official PDF: https://download1.fbr.gov.pk/Docs/2025881983148210Income-Tax-Ordinance,-2001-Amended-upto-31.07.2025.pdf
+Verbatim text from FBR's consolidated "Income Tax Ordinance, 2001, Amended upto 31st July, 2025": Chapter I (Preliminary, including every definition in section 2) and Chapter II (Charge of Tax). The text was extracted from the official PDF, so tables and some formatting are lost. Numbers in square brackets, such as `1[`, are FBR's amendment footnote markers. For exact wording, read FBR's official consolidated Ordinance on the FBR website.
 
 CHAPTER I
 PRELIMINARY

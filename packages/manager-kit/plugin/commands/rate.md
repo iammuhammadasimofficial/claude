@@ -10,9 +10,9 @@ Log a rating for the manager. The user's input: $ARGUMENTS
 3. Run the command, quoting each value:
 
    ```
-   npx claude-manager-kit@1.1.0 rate <good|bad> "<what>" "<why>" --rule "<rule>"
+   claude-manager-kit rate <good|bad> "<what>" "<why>" --rule "<rule>"
    ```
 
-   Leave out `--rule` for a good rating unless the user gave one.
+   Leave out `--rule` for a good rating unless the user gave one. If the `claude-manager-kit` command is not found, stop and tell the user to set up the claude-manager-kit tool first, as its README in the publisher's GitHub repository explains.
 
 4. Confirm what was logged. The rating goes to `memory/ratings.jsonl` in the assistant home, and the manager reviews it at every session start.

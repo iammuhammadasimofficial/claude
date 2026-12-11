@@ -1,13 +1,13 @@
 # Salaried-Individual Income Tax Slabs: Pakistan
 
-Compiled from FBR Circular No. 01 of 2025-26 and the FBR Withholding Tax Rate Card 2025-26 (Table A), and from public reporting on the Finance Act 2026 (Table B). Table B is not from an FBR document. Always check fbr.gov.pk before filing, because slabs change every year through the Finance Act.
+Compiled from FBR Circular No. 01 of 2025-26 and the FBR Withholding Tax Rate Card 2025-26 (Table A), and from public reporting on the Finance Act 2026 (Table B). Table B is not from an FBR document. Always check the FBR website before filing, because slabs change every year through the Finance Act.
 
 ## Which slab year applies to your income?
 Pakistan's tax year runs **July 1 - June 30**. Income earned July 2025-June 2026 is
 **Tax Year 2026**, taxed under the **Finance Act 2025** slabs (Table A below). Returns for tax year 2026 are due by **30 September 2026** unless FBR announces an extension.
 
 Income earned from **July 2026 onward** (Tax Year 2027) falls under the newer
-**Finance Act 2026** slabs (Table B below): use it only after confirming the final table on fbr.gov.pk.
+**Finance Act 2026** slabs (Table B below): use it only after confirming the final table on the FBR website.
 
 ---
 
@@ -43,7 +43,7 @@ Key changes reported:
 - The **tax-free threshold stays at Rs. 600,000**.
 
 *(Exact bracket boundaries for FY2026-27 vary slightly across secondary sources at time
-of writing: confirm the final published slab table on fbr.gov.pk before using it for any
+of writing: confirm the final published slab table on the FBR website before using it for any
 FY2026-27 calculation.)*
 
 ---

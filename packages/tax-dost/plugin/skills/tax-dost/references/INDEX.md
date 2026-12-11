@@ -1,6 +1,6 @@
 # Tax Dost references
 
-Summaries and extracts of official FBR documents for tax year 2026 (income from 1 July 2025 to 30 June 2026, Finance Act 2025). Read the file that matches the question. For exact legal wording, use the official PDF linked in `official-sources.md`.
+Summaries and extracts of official FBR documents for tax year 2026 (income from 1 July 2025 to 30 June 2026, Finance Act 2025). Read the file that matches the question. For exact legal wording, use the official FBR document named in `official-sources.md`.
 
 | File | Use it for | Source |
 |---|---|---|
@@ -12,11 +12,11 @@ Summaries and extracts of official FBR documents for tax year 2026 (income from 
 | `ito-2001-key-sections.md` | Verbatim text of sections 12, 50, 51, 60D, 61, 63, 63A, 101, 102, 103, 111, 114, 116, 149, 154A and 182 | Income Tax Ordinance 2001 |
 | `ito-2001-chapters-1-2.md` | Verbatim Chapters I and II: every definition in section 2, and the charge of tax | Income Tax Ordinance 2001 |
 | `ito-2001-contents.md` | Table of contents of the whole Ordinance, to find a section number | Income Tax Ordinance 2001 |
-| `official-sources.md` | Links to every source, FBR pages and ATL check | |
+| `official-sources.md` | Full title of every source document, where FBR publishes it, and how to check ATL status | |
 
 Notes:
 
 - If the Rate Card and a Circular differ by a rounding amount (for example the fixed amounts in salary slabs 5 and 6), use the Rate Card.
-- Section 154A rates in the Rate Card apply to tax years 2024 to 2026. Check fbr.gov.pk for later years.
+- Section 154A rates in the Rate Card apply to tax years 2024 to 2026. Check the FBR website for later years.
 - Section 63A (tax credit for profit on a low-cost housing loan) was added by the Finance Act 2025.
 - The First Schedule rate tables did not survive text extraction from the Ordinance PDF. Use the Rate Card and Circular 01 for rates.
