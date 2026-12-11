@@ -1,7 +1,7 @@
 {
   "name": "feature-orchestra",
   "displayName": "Feature Orchestra",
-  "version": "0.22.0",
+  "version": "1.0.0",
   "description": "Multi-agent feature-delivery pipeline on Claude Code Agent Teams: a lead agent conducts 60 specialists through requirements and legacy analysis, planning, parallel frontend and backend builds, QA, security and performance reviews, and an open pull request. Works with your own tracker, hosting and observability tools.",
   "author": {
     "name": "Muhammad Asim",
