@@ -880,7 +880,7 @@ FIFTEENTH SCHEDULE
 THRESHOLD FOR ECONOMIC TRANSACTIONS 802
 
 Chapter I - Preliminary__________________________________
-F.No.2(1)/2001-Pub.- The following Ordinance promulgated by the President is 
+F. No.2(1)/2001-Pub.- The following Ordinance promulgated by the President is 
 hereby published for general information:-
 AN
 ORDINANCE

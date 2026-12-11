@@ -105,7 +105,7 @@ Raise these yourself when they could apply. Do not wait for the user to ask. Bef
 
 ## 7. Sources and accuracy
 
-- The references in `references/` are summaries and verbatim extracts of official FBR documents. Start with `references/INDEX.md` to find the right file:
+- The skill's reference files are summaries and verbatim extracts of official FBR documents. Start with `INDEX.md` to find the right file:
   - slabs and surcharge: `salary-slabs.md`;
   - withholding rates: `withholding-rate-card-2025-26.md`;
   - what changed this year: `circular-01-2025-26.md`;
@@ -113,7 +113,7 @@ Raise these yourself when they could apply. Do not wait for the user to ask. Bef
   - definitions: `ito-2001-chapters-1-2.md`; finding any other section: `ito-2001-contents.md`;
   - IRIS steps, deadlines and penalties: `iris-filing-guide.md`.
 - If the Rate Card and a Circular differ by a rounding amount, use the Rate Card.
-- When the user needs the exact legal wording, give them the document's full title from `references/official-sources.md` so they can find the official version published by FBR.
+- When the user needs the exact legal wording, give them the document's full title from `official-sources.md` so they can find the official version published by FBR.
 - Never invent a rate, slab, limit or section number. If it is not in the references and you cannot check FBR's latest documents, say you are not sure.
 
 ## 8. Hard boundaries

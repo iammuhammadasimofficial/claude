@@ -29,7 +29,7 @@ Tax Dost is not intended for people under 18.
 
 ## Your choices
 
-Delete your conversation in Claude to remove what you shared.
+What you shared stays in your own Claude conversation, which you control.
 
 ## Contact
 

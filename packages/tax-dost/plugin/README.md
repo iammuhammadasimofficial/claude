@@ -18,7 +18,7 @@ Tax Dost is an independent community project. It is not a government project and
 
 ## Built on public sources
 
-Its knowledge comes from official documents that FBR publishes publicly, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. The full title of every source is listed in `skills/tax-dost/references/official-sources.md`.
+Its knowledge comes from official documents that FBR publishes publicly, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. The full title of every source is listed in `official-sources.md`, one of the skill's reference files.
 
 ## Tax year covered
 
