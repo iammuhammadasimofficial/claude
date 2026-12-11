@@ -17,7 +17,7 @@ claude-manager-kit lead reply <job> <brief-file>
 
 Rules:
 
-- If the `claude-manager-kit` command is not found, stop and tell the user that this plugin needs the claude-manager-kit tool on their computer, as its README in the publisher's GitHub repository explains.
+- If the `claude-manager-kit` command is not found, stop and tell the user that this plugin needs the claude-manager-kit tool on their computer, as the claude-manager-kit documentation explains.
 - If the user asks for a particular model or working folder, run `claude-manager-kit help` and use the option it lists.
 - With no input, run `lead status` and summarise every job (lead, status, last update).
 - Before `start` or `reply`, run `claude-manager-kit usage` and do not start new work on an account at or above 85 percent of its 5-hour window.

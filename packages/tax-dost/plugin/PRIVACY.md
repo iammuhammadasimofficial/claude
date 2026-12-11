@@ -16,12 +16,12 @@ Tax Dost is made of text files only: instructions for Claude and summaries of pu
 
 Anything you type to Claude, such as income figures, tax already withheld or reliefs you claim, stays in your own Claude conversation. That conversation is handled by Claude under Anthropic's own terms and privacy policy.
 
-Tax Dost asks you not to paste CNIC numbers, passwords, PINs, one-time codes or full bank account numbers into the chat. You enter those yourself on the FBR website.
+Tax Dost asks you not to paste CNIC numbers, passwords, PINs, one-time codes or full bank account numbers into the chat. You enter those yourself in IRIS.
 
 ## Other services
 
-- **Web search:** Claude may search the web, mainly the FBR website, to check the rules for the current tax year.
-- **Browser help:** only if you say yes in the conversation and a browser is connected. You log in to IRIS yourself. Claude lists every field and value and waits for your confirmation before filling a screen, and it never presses Submit. Data you confirm is entered on the FBR IRIS website, which is governed by FBR.
+- **Search:** Claude may search for FBR's latest documents to check the rules for the current tax year.
+- **Browser help:** only if you say yes in the conversation and Claude has a browser available. You log in to IRIS yourself. Claude lists every field and value and waits for your confirmation before filling a screen, and it never presses Submit. Data you confirm is entered in FBR's IRIS system, which is governed by FBR.
 
 ## Children
 
@@ -33,7 +33,7 @@ You can remove the plugin from Claude at any time. Delete your conversation in C
 
 ## Contact
 
-Questions or concerns: use the contact email on the Tax Dost listing in the Claude plugin directory, or open an issue in the publisher's GitHub repository, iammuhammadasimofficial/claude.
+Questions or concerns: use the contact details on the Tax Dost listing in the Claude plugin directory.
 
 ## Changes
 

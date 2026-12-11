@@ -9,7 +9,7 @@ Run this command and summarise the result for the user:
 claude-manager-kit doctor $ARGUMENTS
 ```
 
-- If the `claude-manager-kit` command is not found, stop. Tell the user that this plugin needs the claude-manager-kit tool on their computer, and that its README in the publisher's GitHub repository explains how to get it. Do not get it for them.
+- If the `claude-manager-kit` command is not found, stop. Tell the user that this plugin needs the claude-manager-kit tool on their computer, and that the claude-manager-kit documentation explains how to get it. Do not get it for them.
 - List anything marked as failing first, with the hint the tool printed.
 - Point out bad ratings that have no rule yet, because the manager only learns from a bad rating once it writes a rule.
 - If it says no assistant home was found, suggest `/manager-kit:setup`, or ask the user for the home folder and pass `--home <path>`.

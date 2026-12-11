@@ -13,6 +13,6 @@ Log a rating for the manager. The user's input: $ARGUMENTS
    claude-manager-kit rate <good|bad> "<what>" "<why>" --rule "<rule>"
    ```
 
-   Leave out `--rule` for a good rating unless the user gave one. If the `claude-manager-kit` command is not found, stop and tell the user that this plugin needs the claude-manager-kit tool on their computer, as its README in the publisher's GitHub repository explains.
+   Leave out `--rule` for a good rating unless the user gave one. If the `claude-manager-kit` command is not found, stop and tell the user that this plugin needs the claude-manager-kit tool on their computer, as the claude-manager-kit documentation explains.
 
 4. Confirm what was logged. The rating goes to the ratings log in the `memory/` folder of the assistant home, and the manager reviews it at the start of every manager session.

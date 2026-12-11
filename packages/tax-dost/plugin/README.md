@@ -4,7 +4,7 @@
 
 ## On a phone
 
-The slash commands need Claude Code. On a phone, use the Tax Dost skill in the Claude app instead: it gives the same answers in chat. The Tax Dost page in the publisher's GitHub repository explains how to add the skill.
+The slash commands need Claude Code. On a phone, the Tax Dost skill gives the same answers in chat in the Claude app.
 
 ## Who it is for
 
@@ -18,11 +18,11 @@ Tax Dost is an independent community project. It is not a government project and
 
 ## Built on public sources
 
-Its knowledge comes from official documents that FBR publishes publicly on the FBR website, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. The full title of every source is listed in `skills/tax-dost/references/official-sources.md`.
+Its knowledge comes from official documents that FBR publishes publicly, such as the Finance Act, the Income Tax Ordinance, FBR circulars and the withholding tax rate card. The full title of every source is listed in `skills/tax-dost/references/official-sources.md`.
 
 ## Tax year covered
 
-The bundled references cover **tax year 2026**: income from 1 July 2025 to 30 June 2026, under the Finance Act 2025. Tax rules change every year. For any other year, Tax Dost tells you the bundled rules may be out of date and checks the FBR website before quoting a rate.
+The bundled references cover **tax year 2026**: income from 1 July 2025 to 30 June 2026, under the Finance Act 2025. Tax rules change every year. For any other year, Tax Dost tells you the bundled rules may be out of date and checks FBR's latest documents before quoting a rate.
 
 ## Commands
 
@@ -41,17 +41,17 @@ The `tax-dost` skill also loads by itself when you ask Claude about Pakistani in
 
 - **Stores nothing and sends nothing anywhere.** The plugin is only text: instructions and reference summaries. It has no scripts, no servers and nothing that runs on its own.
 - Tax details you share stay in your own Claude conversation.
-- Claude may search the web, mainly the FBR website, to check the current year's rules.
+- Claude may search for FBR's latest documents to check the current year's rules.
 - Tax Dost asks you not to paste CNIC numbers, passwords or full bank account numbers into the chat.
 
 ## Browser use
 
-Browser help in `/tax-dost:file-iris` happens only if you say yes in the conversation and a browser is connected to Claude.
+Browser help in `/tax-dost:file-iris` happens only if you say yes in the conversation and Claude has a browser available.
 
 - You log in to IRIS yourself. Claude never asks for, reads aloud, stores or types a password, PIN or OTP.
 - Before each screen, Claude lists every field and value it will enter and waits for your OK.
 - Claude never clicks Submit or any final filing button. You review and submit the return yourself.
-- Claude uploads a document only if you name the exact file.
+- Claude attaches a document only if you name the exact file.
 - Without a browser, Tax Dost uses guide mode: it explains each field and the value, and you type it.
 
 ## Limits

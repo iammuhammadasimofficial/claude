@@ -37,7 +37,7 @@ Delete your assistant home folder and the claude-manager-kit folder in your home
 
 ## Contact
 
-Questions or concerns: use the contact address on the Manager Kit listing in the Claude plugin directory, or open an issue in the publisher's GitHub repository, iammuhammadasimofficial/claude.
+Questions or concerns: use the contact details on the Manager Kit listing in the Claude plugin directory.
 
 ## Changes
 

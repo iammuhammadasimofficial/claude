@@ -9,7 +9,7 @@ Run this command and summarise it as a short table (account, where it runs, wind
 claude-manager-kit usage $ARGUMENTS
 ```
 
-If the `claude-manager-kit` command is not found, stop. Tell the user that this plugin needs the claude-manager-kit tool on their computer, and that its README in the publisher's GitHub repository explains how to get it. Do not get it for them.
+If the `claude-manager-kit` command is not found, stop. Tell the user that this plugin needs the claude-manager-kit tool on their computer, and that the claude-manager-kit documentation explains how to get it. Do not get it for them.
 
 The command also saves the limits in the `board/` folder of the assistant home.
 

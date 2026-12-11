@@ -1,6 +1,6 @@
 # Official sources
 
-Every reference in Tax Dost comes from documents that FBR publishes on the FBR website. Copies of the smaller PDFs, and the address of each original, are kept in the Tax Dost GitHub repository in the `packages/tax-dost/official-docs/` folder.
+Every reference in Tax Dost comes from documents that FBR publishes. The publisher keeps copies of the smaller PDFs, with where each original came from, alongside the Tax Dost source.
 
 ## Documents
 
@@ -13,18 +13,18 @@ Every reference in Tax Dost comes from documents that FBR publishes on the FBR w
 | Finance Act, 2025 (57 MiB) | Federal Budget 2025-26 section, Finance Act 2025 page | Explained by Circulars 01 and 02 |
 | Budget 2025-26 Salient Features | Federal Budget 2025-26 section | Background only |
 
-## FBR website sections
+## FBR sections
 
 - Federal Budget 2025-26, with the Finance Act 2025 and its circulars.
 - Acts, ordinances and rules.
 - Withholding tax rate cards.
-- IRIS, the online filing portal, and its payment page for creating a PSID.
+- IRIS, FBR's filing system, and its payment page for creating a PSID.
 
 ## Active Taxpayer List (ATL)
 
 - SMS: send "ATL", a space and the 13-digit CNIC to 9966.
-- Web: the ATL check on the FBR website.
+- FBR's own ATL check.
 
 ## Staying current
 
-Tax law changes every year through the Finance Act, and FBR issues circulars and SROs between budgets. These references cover tax year 2026 (Finance Act 2025). For tax year 2027 and later, check the Finance Act 2026 and the newest Rate Card on the FBR website first.
+Tax law changes every year through the Finance Act, and FBR issues circulars and SROs between budgets. These references cover tax year 2026 (Finance Act 2025). For tax year 2027 and later, check the Finance Act 2026 and the newest Rate Card published by FBR first.

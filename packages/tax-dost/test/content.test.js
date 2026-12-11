@@ -47,8 +47,8 @@ test('both READMEs carry the positioning statements', () => {
   for (const f of ['README.md', 'plugin/README.md']) {
     const text = read(f);
     assert.ok(text.includes('It is not a government project and is not affiliated with, endorsed by, or an official product of FBR or the Government of Pakistan.'), `${f}: not official`);
-    // The plugin README names no web addresses (Claude directory policy), so it says "the FBR website".
-    assert.ok(/Its knowledge comes from official documents that FBR publishes publicly on (fbr\.gov\.pk|the FBR website)/.test(text), `${f}: sources`);
+    // The plugin README names no web addresses (Claude directory policy).
+    assert.ok(text.includes('Its knowledge comes from official documents that FBR publishes publicly'), `${f}: sources`);
     assert.ok(text.includes('I built Tax Dost to help people.'), `${f}: why`);
     assert.ok(text.includes('tax year 2026'), `${f}: tax year`);
   }

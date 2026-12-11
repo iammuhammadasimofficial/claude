@@ -1,7 +1,7 @@
 # FBR Withholding Income Tax Rate Card
 **Updated up to June 30, 2025, as per Finance Act, 2025**
 
-Source: FBR Withholding Tax Rate Card, updated to 30 June 2025, published as a PDF on the FBR website.
+Source: FBR Withholding Tax Rate Card, updated to 30 June 2025, published by FBR as a PDF.
 
 > Disclaimer (FBR's own): This Withholding Tax Rates Card is an effort to facilitate
 > taxpayers, withholding agents and other stakeholders. The original statute (Income Tax

@@ -1,7 +1,7 @@
 # FBR IRIS Portal: Filing Guide Summary for Salaried Individuals
 
 Compiled from public how-to guides and the structure of FBR's IRIS portal. It is not an FBR document. Screens change, so follow what IRIS shows.
-Portal: IRIS, FBR's online filing portal, reached from the FBR website.
+Portal: IRIS, FBR's own filing system.
 
 ## 1. What IRIS is
 IRIS (Integrated Revenue Information System) is FBR's official digital platform for all
@@ -10,10 +10,10 @@ payments, and notice management. IRIS 2.0 is the current redesigned interface (2
 
 ## 2. Registration (first-time filers only)
 - Your **CNIC (13 digits, no dashes)** doubles as your NTN once activated through IRIS.
-- You need: CNIC, a mobile SIM registered in your own name/CNIC, a personal email
-  address, and (typically) bank account details.
+- You need: CNIC, a mobile SIM registered in your own name/CNIC, a personal mail
+  account, and (typically) bank account details.
 - Registration is **free** and normally takes 10-15 minutes if your CNIC/mobile are
-  correctly linked with NADRA.
+  correctly matched with NADRA.
 - Use the official IRIS registration page directly: never a third-party form sent via
   social media.
 
@@ -58,7 +58,7 @@ payments, and notice management. IRIS 2.0 is the current redesigned interface (2
 
 ## 7. Deadlines and penalties
 - **Tax Year 2025-26 deadline: 30 September 2026** for salaried individuals and AOPs
-  (companies: 31 December 2026). FBR sometimes extends this: check the FBR website for
+  (companies: 31 December 2026). FBR sometimes extends this: check FBR's latest notices for
   any official extension before assuming one applies.
 - Missing the deadline triggers: a penalty under **Section 182** (reported around
   Rs. 1,000/day or per month depending on the source: confirm exact current
@@ -69,7 +69,7 @@ payments, and notice management. IRIS 2.0 is the current redesigned interface (2
   submitted) before your name appears: typically 2-7 days for a straightforward,
   error-free return.
 - Check ATL status anytime: SMS "ATL" + your 13-digit CNIC to **9966**, or use the
-  ATL verification tool at the FBR website.
+  ATL check that FBR provides.
 - Being on the ATL substantially lowers withholding tax rates across banking, vehicle,
   and property transactions (see `withholding-rate-card-2025-26.md` for exact ATL vs.
   Non-ATL rate differentials).

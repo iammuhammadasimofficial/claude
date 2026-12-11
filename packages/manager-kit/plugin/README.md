@@ -6,7 +6,7 @@ This plugin lets you run that manager from inside Claude Code with slash command
 
 ## Before you start
 
-The plugin works with the claude-manager-kit tool on your computer. The claude-manager-kit README in the publisher's GitHub repository explains how to get it. The plugin is written for claude-manager-kit 1.1.
+The plugin works with the claude-manager-kit tool on your computer. The claude-manager-kit documentation explains how to get it. The plugin is written for claude-manager-kit 1.1.
 
 ## Commands
 
@@ -34,7 +34,7 @@ The publisher collects no data. The full privacy policy is in `PRIVACY.md` in th
 
 ## More
 
-Full documentation, the wizard, safety model and platform notes are in the claude-manager-kit README in the publisher's GitHub repository.
+Full documentation, the wizard, safety model and platform notes are in the claude-manager-kit documentation.
 
 ## License
 

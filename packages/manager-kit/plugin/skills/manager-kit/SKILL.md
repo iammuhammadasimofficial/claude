@@ -13,7 +13,7 @@ All commands run through the claude-manager-kit tool on the user's computer:
 claude-manager-kit <command>
 ```
 
-If the `claude-manager-kit` command is not found, tell the user that this plugin needs the claude-manager-kit tool, and that its README in the publisher's GitHub repository explains how to get it. Do not get it for them. This plugin is written for claude-manager-kit 1.1. If `claude-manager-kit --version` reports an older version, say that some commands may be missing.
+If the `claude-manager-kit` command is not found, tell the user that this plugin needs the claude-manager-kit tool, and that the claude-manager-kit documentation explains how to get it. Do not get it for them. This plugin is written for claude-manager-kit 1.1. If `claude-manager-kit --version` reports an older version, say that some commands may be missing.
 
 ## Recognise an assistant home
 
