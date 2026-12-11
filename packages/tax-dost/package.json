@@ -1,6 +1,6 @@
 {
   "name": "tax-dost",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "description": "Tax Dost: unofficial Claude plugin to help people in Pakistan prepare and file their income tax return. Not affiliated with FBR.",
   "type": "module",
   "bin": {

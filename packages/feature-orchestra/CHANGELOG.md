@@ -1,5 +1,11 @@
 # feature-orchestra
 
+## 1.0.0
+
+### Major Changes
+
+- a2c7979: Feature Orchestra 1.0.0: first stable release under the new name (formerly claude-code-teams). README now shows the pipeline in use (illustration).
+
 ## 0.22.0
 
 ### Minor Changes

@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.5
+
+### Patch Changes
+
+- a2c7979: README shows Manager Kit in use in the Claude desktop app (illustration). Repository links point at packages/manager-kit in the monorepo.
+
 ## 1.1.0
 
 Added
