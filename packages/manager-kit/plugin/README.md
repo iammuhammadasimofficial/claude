@@ -22,10 +22,10 @@ The `manager-kit` skill loads when you work in an assistant home or ask about yo
 
 ## What this plugin runs, reads and sends
 
-- **Runs:** only the claude-manager-kit tool with the subcommands above. Claude asks for your permission before each command, as usual.
+- **Runs:** only the claude-manager-kit tool with the subcommands above. Claude checks with you before each command, as usual.
 - **Reads and writes:** files in your assistant home and in the claude-manager-kit folder in your home directory, where lead jobs keep their files.
 - **Sends:** nothing itself. claude-manager-kit makes no network calls of its own. Lead jobs run on your other Claude accounts or computers, so your Claude conversations go to Anthropic as they always do.
-- **Never:** asks you for account secrets, and never runs the interactive wizard for you.
+- **Never:** runs the interactive wizard for you.
 - **Nothing runs on its own.** The plugin only acts when you use one of its commands or ask Claude about your manager.
 
 ## Privacy

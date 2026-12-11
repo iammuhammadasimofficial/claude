@@ -29,7 +29,7 @@ Tax Dost is not intended for people under 18.
 
 ## Your choices
 
-You can remove the plugin from Claude at any time. Delete your conversation in Claude to remove what you shared.
+Delete your conversation in Claude to remove what you shared.
 
 ## Contact
 

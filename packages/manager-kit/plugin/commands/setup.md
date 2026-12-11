@@ -17,5 +17,3 @@ The setup wizard is interactive. It asks questions, and some steps need the user
 
 4. If they want a preview first, you may run `claude-manager-kit setup --dry-run --yes` yourself. It writes into a temporary folder, uses every default, and touches nothing else. Show where it wrote the files.
 5. If an assistant home already exists, suggest `/manager-kit:doctor` instead, or `claude-manager-kit update` to refresh the playbook while keeping what the manager has learned.
-
-Never ask the user for private details such as account secrets.

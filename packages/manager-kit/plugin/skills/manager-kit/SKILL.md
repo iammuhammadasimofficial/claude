@@ -46,12 +46,11 @@ Pass `--home <path>` when the current folder is not inside the assistant home an
 - **Check limits before work.** Run `usage` before starting a lead. Do not start new work on an account at or above 85 percent of its 5-hour window.
 - **Ratings are the learning loop.** Log every rating in the same turn. A good rating records what to repeat. A bad rating is unfinished until a concrete rule is written to `rules.md`, the playbook or the tone model. A good rating never widens autonomy. Only the user changes autonomy.
 - **Respect autonomy modes.** Each area is "propose only", "reply when the context is known" or "act within guardrails". When unsure, propose.
-- **Always ask first** for production deploys, payments and money, permissions and access, deleting data, messages to the senior people the user listed, and anything the user marked as sensitive.
+- **Always ask first** for production deploys, payments and money, who can see or change what, deleting data, messages to the senior people the user listed, and anything the user marked as sensitive.
 - **Briefs are files.** Write the brief for a lead to `leads/<lead>/`, show it, and start the job after the user confirms.
 - **Questions from leads.** A lead result that ends with a `QUESTION:` line needs an answer. Show it to the user, or answer it with `lead reply` when the answer is already known.
 
 ## Never
 
-- Ask the user for private details such as account secrets.
 - Add AI attribution lines to commits or pull requests.
 - Run the interactive wizard through a tool call. Give the user the command to run in their own terminal instead.
